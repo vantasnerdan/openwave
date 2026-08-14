@@ -1,0 +1,80 @@
+{
+  "status": "tested construction fails the inverse-square oracle; Newton-limit row remains open",
+  "reads": [
+    {
+      "n": 16,
+      "h": 3.0,
+      "kind": "anti",
+      "fit_exponent_p": 5.116595781246921,
+      "fit_exponent_standard_error": 2.353772896732821,
+      "plateau_cv": 2.674955853649534,
+      "all_interior_forces_attractive": false,
+      "composition_spread_rel_l2": 0.0017913878359511414,
+      "gates": {
+        "all_lorentz_residuals_lt_1e_minus_10": true,
+        "all_inertia_matrices_positive": true,
+        "b_zero_control_lt_1e_minus_10": true,
+        "b_sign_evenness_lt_1e_minus_8": true,
+        "J_sign_evenness_lt_1e_minus_12": true,
+        "composition_spread_lt_0p1": true,
+        "all_interior_forces_attractive": false,
+        "force_exponent_standard_error_lt_0p25": false,
+        "force_exponent_compatible_with_2_at_2sigma": true,
+        "inverse_square_plateau_cv_lt_0p15": false
+      }
+    },
+    {
+      "n": 24,
+      "h": 2.0,
+      "kind": "anti",
+      "fit_exponent_p": 15.663005231717595,
+      "fit_exponent_standard_error": null,
+      "plateau_cv": 3.002016646899543,
+      "all_interior_forces_attractive": false,
+      "composition_spread_rel_l2": 0.001158925834095016,
+      "gates": {
+        "all_lorentz_residuals_lt_1e_minus_10": true,
+        "all_inertia_matrices_positive": true,
+        "b_zero_control_lt_1e_minus_10": true,
+        "b_sign_evenness_lt_1e_minus_8": true,
+        "J_sign_evenness_lt_1e_minus_12": true,
+        "composition_spread_lt_0p1": true,
+        "all_interior_forces_attractive": false,
+        "force_exponent_standard_error_lt_0p25": false,
+        "force_exponent_compatible_with_2_at_2sigma": false,
+        "inverse_square_plateau_cv_lt_0p15": false
+      }
+    },
+    {
+      "n": 16,
+      "h": 3.0,
+      "kind": "same",
+      "fit_exponent_p": -1.2735467969555374,
+      "fit_exponent_standard_error": 1.655438194206763,
+      "plateau_cv": 0.76722451028276,
+      "all_interior_forces_attractive": false,
+      "composition_spread_rel_l2": 0.00019864136024415837,
+      "gates": {
+        "all_lorentz_residuals_lt_1e_minus_10": true,
+        "all_inertia_matrices_positive": true,
+        "b_zero_control_lt_1e_minus_10": true,
+        "b_sign_evenness_lt_1e_minus_8": true,
+        "J_sign_evenness_lt_1e_minus_12": true,
+        "composition_spread_lt_0p1": true,
+        "all_interior_forces_attractive": false,
+        "force_exponent_standard_error_lt_0p25": false,
+        "force_exponent_compatible_with_2_at_2sigma": true,
+        "inverse_square_plateau_cv_lt_0p15": false
+      }
+    }
+  ],
+  "gates": {
+    "all_construction_controls_pass": true,
+    "all_force_gates_pass_at_both_anti_resolutions": false,
+    "seed_sector_independence": false,
+    "model_owner_approved_two_center_mass_state": false,
+    "stationary_two_body_refinement_complete": false
+  },
+  "newton_limit_established": false,
+  "interpretation": "The exact Lorentz, fixed-J, sign, null, and composition controls pass, but the spline forces change sign and neither the exponent nor -F d^2 is stable.  This rejects the tested ansatz family; it does not refute a Newton limit for an as-yet unspecified canonical M5 mass state."
+}

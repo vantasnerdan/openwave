@@ -1,0 +1,1222 @@
+{
+  "claims": [
+    {
+      "claim": "The sum, 12, and 21 constructions are proper Lorentz compositions.",
+      "evidence": "Independent scipy matrix exponentials preserve eta and determinant one; every reported residual is below 1e-10.",
+      "id": "A1",
+      "verdict": "CONFIRMED"
+    },
+    {
+      "claim": "Two local clock flows require the full symmetric K_ab, including K12.",
+      "evidence": "Independent polarization reproduces omega^T K omega, and deleting K12 materially changes at least one reported clock energy in every dataset.",
+      "id": "A2",
+      "verdict": "CONFIRMED"
+    },
+    {
+      "claim": "At fixed J, omega=(1/2)K^-1 J and E_clock=(1/4)J^T K^-1 J.",
+      "evidence": "The independent stationary algebra and every reported single/pair clock-energy arithmetic close within floating-point tolerance.",
+      "id": "A3",
+      "verdict": "CONFIRMED"
+    },
+    {
+      "claim": "U is the pair dressing correction minus twice the single dressing correction.",
+      "evidence": "Every N16/N24 U entry was reconstructed from the reported total fixed-J energies without importing the primary implementation.",
+      "id": "A4",
+      "verdict": "CONFIRMED"
+    },
+    {
+      "claim": "The stored b-only and J-only controls are separate and pass their registered thresholds.",
+      "evidence": "Every JSON now stores distinct b-only and J-only residuals. J-evenness also follows independently from the quadratic fixed-J formula; the b-only residual remains an aggregate primary measurement because signed curves are not serialized.",
+      "id": "A5",
+      "verdict": "CONFIRMED"
+    },
+    {
+      "claim": "The reported composition-spread control covers all three constructions.",
+      "evidence": "Every stored value reproduces the maximum over all three pairwise curve differences normalized by the primary sum-curve norm. The maximum is about 0.18%; the compositions remain noncommuting and author-unapproved.",
+      "id": "A6",
+      "verdict": "CONFIRMED"
+    },
+    {
+      "claim": "Compatibility of the primary fitted exponent with two is affirmative inverse-square evidence.",
+      "evidence": "The independent secant/direct-potential route finds mixed force signs, failed d^2 plateaux, and no supported inverse-square curve. N24 now records the uncertainty as null; the broad N16 intervals still contain two only because the fits are uninformative.",
+      "id": "A7",
+      "verdict": "REFUTED"
+    },
+    {
+      "claim": "The pilot is a negative ansatz diagnostic, not a Newton-limit measurement.",
+      "evidence": "Every primary all-gates verdict is false, and an independent derivative/model route also rejects inverse-square support.",
+      "id": "A8",
+      "verdict": "CONFIRMED"
+    },
+    {
+      "claim": "Canonical two-center/fixed-J mass physics and refinement remain missing.",
+      "evidence": "The JSONs disclose the missing owner-approved composition, mass dictionary, stationary/reaction-force state, refinement, and G; N16->N24 anti curves change by about 32 percent.",
+      "id": "A9",
+      "verdict": "CONFIRMED"
+    },
+    {
+      "claim": "The method note states the Lorentz-composition, full-K, fixed-J, subtraction, and force equations correctly.",
+      "evidence": "Every load-bearing displayed equation agrees with the independent matrix-exponential, polarization, and fixed-J derivation.",
+      "id": "A10",
+      "verdict": "CONFIRMED"
+    },
+    {
+      "claim": "The method note's numerical and scope wording exactly matches the evidence.",
+      "evidence": "The equations, fixed-current convention, maximum-pairwise composition summary, ansatz-level scope, and no-continuum-verdict wording match the independent audit.",
+      "id": "A11",
+      "verdict": "CONFIRMED"
+    }
+  ],
+  "cross_resolution": {
+    "comparisons": {
+      "12": {
+        "max_absolute_change": 2.797069053492862,
+        "relative_l2_change_n16_to_n24": 0.3186602053202075
+      },
+      "21": {
+        "max_absolute_change": 2.797313141939471,
+        "relative_l2_change_n16_to_n24": 0.31902734366617624
+      },
+      "sum": {
+        "max_absolute_change": 2.797107569079424,
+        "relative_l2_change_n16_to_n24": 0.3188485164019205
+      }
+    },
+    "converged": false,
+    "minimum_relative_l2_change": 0.3186602053202075,
+    "reason": "Two resolutions do not establish convergence, and every anti-pair curve changes by about 32 percent in relative L2 norm."
+  },
+  "datasets": {
+    "m5_boosted_clock_force_pilot_n16_anti.json": {
+      "all_K_positive_definite_recomputed": true,
+      "all_pairwise_composition_spreads": {
+        "12_vs_21": 0.0017913878359511414,
+        "12_vs_sum": 0.0009360537514871004,
+        "21_vs_sum": 0.0008553668228996372
+      },
+      "any_independent_inverse_square_support": false,
+      "config": {
+        "boost": 0.08,
+        "boost_core": 3.0,
+        "boost_range": 8.0,
+        "box": 48.0,
+        "clock_radius": 7.0,
+        "current": 0.1,
+        "kind": "anti",
+        "n": 16,
+        "separations": [
+          10.0,
+          12.0,
+          15.0,
+          18.0,
+          21.0,
+          24.0,
+          27.0,
+          30.0
+        ]
+      },
+      "corrected_max_pairwise_composition_spread": 0.0017913878359511414,
+      "force_audits": {
+        "12": {
+          "all_secant_forces_attractive": false,
+          "best_model_by_aicc": "yukawa",
+          "force_midpoints": [
+            11.0,
+            13.5,
+            16.5,
+            19.5,
+            22.5,
+            25.5,
+            28.5
+          ],
+          "force_secants": [
+            1.0810908688998655,
+            1.3624668570996203,
+            0.12833106719243403,
+            -0.18637621591135792,
+            -0.053720868082043204,
+            0.022987913178467306,
+            -0.08882492071057158
+          ],
+          "inverse_square_supported": false,
+          "method": "adjacent secant force plus direct unweighted potential fits",
+          "minus_force_times_d2": [
+            -130.81199513688372,
+            -248.30958470640581,
+            -34.93813304314017,
+            70.86955610029385,
+            27.19618946653437,
+            -14.947890544298366,
+            72.14804184716176
+          ],
+          "models": {
+            "constant": {
+              "aicc": 15.653366528736495,
+              "coefficient": 0.0,
+              "intercept": 4.369852096153572,
+              "sse": 40.55986473893817
+            },
+            "generic_power": {
+              "aicc": 5.8043997597695025,
+              "attractive": false,
+              "coefficient": 167034.88349707104,
+              "force_exponent": 5.402810122978296,
+              "hit_scan_boundary": false,
+              "intercept": 2.9073260975691153,
+              "jackknife_force_exponents": [
+                20.0,
+                20.0,
+                4.534862670430115,
+                5.213094544157112,
+                5.4053047913260475,
+                5.325176293289732,
+                5.294654283278254,
+                5.098077038713656
+              ],
+              "jackknife_span": 15.465137329569885,
+              "rms": 0.678938306424627,
+              "sse": 3.6876577914459254
+            },
+            "inverse_distance": {
+              "aicc": 9.032483058036195,
+              "attractive": false,
+              "coefficient": 86.78581695056356,
+              "force_amplitude_C": -86.78581695056356,
+              "intercept": -0.676869435181284,
+              "loo_rms": 1.6718268736546287,
+              "rms": 1.1788391594974403,
+              "sse": 11.117294111717051
+            },
+            "linear_string": {
+              "aicc": 14.493565891146021,
+              "attractive": false,
+              "coefficient": -0.22771797483666553,
+              "constant_force": 0.22771797483666553,
+              "intercept": 8.838817352323133,
+              "loo_rms": 2.3445377517578514,
+              "rms": 1.6583910215415543,
+              "sse": 22.00208624263712
+            },
+            "yukawa": {
+              "aicc": 4.585106379859128,
+              "attractive": false,
+              "coefficient": 1336.871003614048,
+              "decay_range": 3.3104941738764886,
+              "hit_scan_boundary": false,
+              "intercept": 3.00200415464856,
+              "rms": 0.6291215163097361,
+              "sse": 3.1663510582708927
+            }
+          },
+          "secant_force_sign_changes": 3,
+          "signed_plateau_cv": 2.920622892444138
+        },
+        "21": {
+          "all_secant_forces_attractive": false,
+          "best_model_by_aicc": "yukawa",
+          "force_midpoints": [
+            11.0,
+            13.5,
+            16.5,
+            19.5,
+            22.5,
+            25.5,
+            28.5
+          ],
+          "force_secants": [
+            1.077386555364181,
+            1.3591438898621597,
+            0.127311915002308,
+            -0.18647581021393123,
+            -0.05372349355530304,
+            0.022987896673566155,
+            -0.08882492072534849
+          ],
+          "inverse_square_supported": false,
+          "method": "adjacent secant force plus direct unweighted potential fits",
+          "minus_force_times_d2": [
+            -130.36377319906592,
+            -247.7039739273786,
+            -34.660668859378355,
+            70.90742683384735,
+            27.197518612372164,
+            -14.947879811986393,
+            72.14804185916431
+          ],
+          "models": {
+            "constant": {
+              "aicc": 15.601662621800644,
+              "coefficient": 0.0,
+              "intercept": 4.365132894736613,
+              "sse": 40.29857208019132
+            },
+            "generic_power": {
+              "aicc": 5.779709410772988,
+              "attractive": false,
+              "coefficient": 167770.8657352063,
+              "force_exponent": 5.406205000771508,
+              "hit_scan_boundary": false,
+              "intercept": 2.9083323700413417,
+              "jackknife_force_exponents": [
+                20.0,
+                20.0,
+                4.536551821237293,
+                5.216569994526378,
+                5.408662185682906,
+                5.328330521880009,
+                5.297929041487369,
+                5.101029055932101
+              ],
+              "jackknife_span": 15.463448178762707,
+              "rms": 0.6778914129042783,
+              "sse": 3.676294141514871
+            },
+            "inverse_distance": {
+              "aicc": 8.997923580268,
+              "attractive": false,
+              "coefficient": 86.47077680493909,
+              "force_amplitude_C": -86.47077680493909,
+              "intercept": -0.6632685937384317,
+              "loo_rms": 1.6681185795737872,
+              "rms": 1.1762956533236757,
+              "sse": 11.069371712225385
+            },
+            "linear_string": {
+              "aicc": 14.450895796050016,
+              "attractive": false,
+              "coefficient": -0.22683121271010623,
+              "constant_force": 0.22683121271010623,
+              "intercept": 8.816695444172447,
+              "loo_rms": 2.338184390889475,
+              "rms": 1.653974182339289,
+              "sse": 21.885044766759357
+            },
+            "yukawa": {
+              "aicc": 4.563067257396596,
+              "attractive": false,
+              "coefficient": 1332.3482765138276,
+              "decay_range": 3.3104941738764886,
+              "hit_scan_boundary": false,
+              "intercept": 3.001912477455929,
+              "rms": 0.6282555324854102,
+              "sse": 3.1576401127882106
+            }
+          },
+          "secant_force_sign_changes": 3,
+          "signed_plateau_cv": 2.930225327838906
+        },
+        "sum": {
+          "all_secant_forces_attractive": false,
+          "best_model_by_aicc": "yukawa",
+          "force_midpoints": [
+            11.0,
+            13.5,
+            16.5,
+            19.5,
+            22.5,
+            25.5,
+            28.5
+          ],
+          "force_secants": [
+            1.0791966000798325,
+            1.360730910783312,
+            0.12778221353145428,
+            -0.18642759084151805,
+            -0.05372218610133691,
+            0.022987904926923857,
+            -0.08882492071796595
+          ],
+          "inverse_square_supported": false,
+          "method": "adjacent secant force plus direct unweighted potential fits",
+          "minus_force_times_d2": [
+            -130.58278860965973,
+            -247.99320849025864,
+            -34.78870763393843,
+            70.88909141748724,
+            27.19685671380181,
+            -14.947885178732237,
+            72.14804185316784
+          ],
+          "models": {
+            "constant": {
+              "aicc": 15.626416782517461,
+              "coefficient": 0.0,
+              "intercept": 4.367379556575927,
+              "sse": 40.42345986505647
+            },
+            "generic_power": {
+              "aicc": 5.791425318563272,
+              "attractive": false,
+              "coefficient": 167450.1616420218,
+              "force_exponent": 5.404662708552215,
+              "hit_scan_boundary": false,
+              "intercept": 2.9078583454256126,
+              "jackknife_force_exponents": [
+                20.0,
+                20.0,
+                4.535805048349665,
+                5.215001140773069,
+                5.407137133522795,
+                5.326900790335159,
+                5.296443485057939,
+                5.099700467126065
+              ],
+              "jackknife_span": 15.464194951650335,
+              "rms": 0.678387976765442,
+              "sse": 3.68168197615928
+            },
+            "inverse_distance": {
+              "aicc": 9.014605742241763,
+              "attractive": false,
+              "coefficient": 86.62119897957554,
+              "force_amplitude_C": -86.62119897957554,
+              "intercept": -0.6697692002224712,
+              "loo_rms": 1.669917331954625,
+              "rms": 1.177522740077999,
+              "sse": 11.09247842720639
+            },
+            "linear_string": {
+              "aicc": 14.471403992399665,
+              "attractive": false,
+              "coefficient": -0.22725404672241314,
+              "constant_force": 0.22725404672241314,
+              "intercept": 8.827240223503283,
+              "loo_rms": 2.341238588771761,
+              "rms": 1.6560955432946147,
+              "sse": 21.94121958816228
+            },
+            "yukawa": {
+              "aicc": 4.5735116567059855,
+              "attractive": false,
+              "coefficient": 1334.5125640638043,
+              "decay_range": 3.3104941738764886,
+              "hit_scan_boundary": false,
+              "intercept": 3.001944702552986,
+              "rms": 0.6286657758472398,
+              "sse": 3.161765261772895
+            }
+          },
+          "secant_force_sign_changes": 3,
+          "signed_plateau_cv": 2.9256338510916953
+        }
+      },
+      "full_K_is_observably_load_bearing": true,
+      "max_abs_K12": 23.65021620988565,
+      "max_arithmetic_residuals": {
+        "J_sign_evenness_residual": 0.0,
+        "K_condition_residual": 1.3322676295501878e-15,
+        "K_eigenvalue_residual": 0.0,
+        "K_symmetry_residual": 0.0,
+        "diagonal_only_relative_mutation": 0.3948198125086937,
+        "fixed_J_clock_residual": 0.0,
+        "static_energy_residual": 0.0,
+        "total_fixed_J_residual": 0.0
+      },
+      "max_pair_delta_residual": 0.0,
+      "max_reported_lorentz_residual": 8.881784197001252e-16,
+      "max_self_subtracted_U_residual": 0.0,
+      "primary_exponent_compatibility_gate": true,
+      "reported_J_sign_control": 0.0,
+      "reported_all_gates_pass": false,
+      "reported_b_sign_control": 0.0,
+      "reported_b_zero_control": 0.0,
+      "reported_composition_spread": 0.0017913878359511414,
+      "reported_composition_spread_residual": 0.0,
+      "scope_disclosures": {
+        "canonical_composition_missing_is_disclosed": true,
+        "canonical_mass_dictionary_missing_is_disclosed": true,
+        "observed_G_missing_is_disclosed": true,
+        "refinement_missing_is_disclosed": true,
+        "stationary_or_reaction_force_missing_is_disclosed": true,
+        "status_is_explicit_ansatz_negative": true
+      },
+      "scope_disclosures_complete": true,
+      "sign_control_audit_scope": "J-evenness is independently exact for the audited quadratic fixed-J formula. The b-only number is a primary aggregate claim because the signed field curves are not part of the JSON claim surface.",
+      "single_delta_residual": 0.0,
+      "split_sign_controls_pass": true,
+      "split_sign_controls_present": true
+    },
+    "m5_boosted_clock_force_pilot_n16_same.json": {
+      "all_K_positive_definite_recomputed": true,
+      "all_pairwise_composition_spreads": {
+        "12_vs_21": 0.00019864136024415837,
+        "12_vs_sum": 0.00019572173331994805,
+        "21_vs_sum": 4.4031616528730174e-05
+      },
+      "any_independent_inverse_square_support": false,
+      "config": {
+        "boost": 0.08,
+        "boost_core": 3.0,
+        "boost_range": 8.0,
+        "box": 48.0,
+        "clock_radius": 7.0,
+        "current": 0.1,
+        "kind": "same",
+        "n": 16,
+        "separations": [
+          10.0,
+          12.0,
+          15.0,
+          18.0,
+          21.0,
+          24.0,
+          27.0,
+          30.0
+        ]
+      },
+      "corrected_max_pairwise_composition_spread": 0.00019864136024415837,
+      "force_audits": {
+        "12": {
+          "all_secant_forces_attractive": false,
+          "best_model_by_aicc": "linear_string",
+          "force_midpoints": [
+            11.0,
+            13.5,
+            16.5,
+            19.5,
+            22.5,
+            25.5,
+            28.5
+          ],
+          "force_secants": [
+            -0.5706447507485741,
+            0.39893755375453094,
+            -0.48704576305846103,
+            -0.7370702011637368,
+            -0.6580036969320702,
+            -0.3711631073320518,
+            -0.40734343590189326
+          ],
+          "inverse_square_supported": false,
+          "method": "adjacent secant force plus direct unweighted potential fits",
+          "minus_force_times_d2": [
+            69.04801484057747,
+            -72.70636917176326,
+            132.598208992666,
+            280.2709439925109,
+            333.11437157186054,
+            241.34881054266668,
+            330.8647058113128
+          ],
+          "models": {
+            "constant": {
+              "aicc": 19.873615553017384,
+              "coefficient": 0.0,
+              "intercept": 4.08004512239117,
+              "sse": 68.73854829884289
+            },
+            "generic_power": {
+              "aicc": 14.612610423949073,
+              "attractive": true,
+              "coefficient": -169.2517340872388,
+              "force_exponent": 1.05,
+              "hit_scan_boundary": true,
+              "intercept": 150.4145691357262,
+              "jackknife_force_exponents": [
+                1.05,
+                1.05,
+                1.05,
+                1.05,
+                1.05,
+                1.05,
+                1.05,
+                1.05
+              ],
+              "jackknife_span": 0.0,
+              "rms": 1.177375903442538,
+              "sse": 11.089712144057057
+            },
+            "inverse_distance": {
+              "aicc": 13.031946025448272,
+              "attractive": true,
+              "coefficient": -113.55891148051174,
+              "force_amplitude_C": 113.55891148051174,
+              "intercept": 10.683661056203334,
+              "loo_rms": 2.1268131920930027,
+              "rms": 1.513608638556152,
+              "sse": 18.328088885694466
+            },
+            "linear_string": {
+              "aicc": 3.4681612478195,
+              "attractive": true,
+              "coefficient": 0.4202129674316798,
+              "constant_force": -0.4202129674316798,
+              "intercept": -4.166634363455545,
+              "loo_rms": 1.0831901964908206,
+              "rms": 0.832568380292457,
+              "sse": 5.545360862902443
+            },
+            "yukawa": {
+              "aicc": 18.643386246553803,
+              "attractive": true,
+              "coefficient": -113.70439406221186,
+              "decay_range": 300.0,
+              "hit_scan_boundary": true,
+              "intercept": 10.325207525140137,
+              "rms": 1.5146912766538985,
+              "sse": 18.354317308571332
+            }
+          },
+          "secant_force_sign_changes": 2,
+          "signed_plateau_cv": 0.7477195583792824
+        },
+        "21": {
+          "all_secant_forces_attractive": false,
+          "best_model_by_aicc": "linear_string",
+          "force_midpoints": [
+            11.0,
+            13.5,
+            16.5,
+            19.5,
+            22.5,
+            25.5,
+            28.5
+          ],
+          "force_secants": [
+            -0.5704245659530436,
+            0.39955881153213113,
+            -0.4870431368050845,
+            -0.7371054460953465,
+            -0.6580054358321945,
+            -0.3711631191286007,
+            -0.407343435913513
+          ],
+          "inverse_square_supported": false,
+          "method": "adjacent secant force plus direct unweighted potential fits",
+          "minus_force_times_d2": [
+            69.02137248031828,
+            -72.8195934017309,
+            132.59749399518427,
+            280.28434587775547,
+            333.11525189004846,
+            241.34881821337262,
+            330.86470582075094
+          ],
+          "models": {
+            "constant": {
+              "aicc": 19.871177257752702,
+              "coefficient": 0.0,
+              "intercept": 4.080512912050417,
+              "sse": 68.71760088165203
+            },
+            "generic_power": {
+              "aicc": 14.619565538655879,
+              "attractive": true,
+              "coefficient": -169.20681916234764,
+              "force_exponent": 1.05,
+              "hit_scan_boundary": true,
+              "intercept": 150.3762036207196,
+              "jackknife_force_exponents": [
+                1.05,
+                1.05,
+                1.05,
+                1.05,
+                1.05,
+                1.05,
+                1.05,
+                1.05
+              ],
+              "jackknife_span": 0.0,
+              "rms": 1.1778878137256545,
+              "sse": 11.099357613787216
+            },
+            "inverse_distance": {
+              "aicc": 13.036273126604385,
+              "attractive": true,
+              "coefficient": -113.52414323839115,
+              "force_amplitude_C": 113.52414323839115,
+              "intercept": 10.682107021994556,
+              "loo_rms": 2.127347033721115,
+              "rms": 1.5140180400193175,
+              "sse": 18.338005004031487
+            },
+            "linear_string": {
+              "aicc": 3.479103995718291,
+              "attractive": true,
+              "coefficient": 0.4201180734617727,
+              "constant_force": -0.4201180734617727,
+              "intercept": -4.1643042796368706,
+              "loo_rms": 1.0839705326046813,
+              "rms": 0.8331379866717262,
+              "sse": 5.55295123868334
+            },
+            "yukawa": {
+              "aicc": 18.647706416623446,
+              "attractive": true,
+              "coefficient": -113.66956509405476,
+              "decay_range": 300.0,
+              "hit_scan_boundary": true,
+              "intercept": 10.323762349480365,
+              "rms": 1.515100314618597,
+              "sse": 18.36423170685897
+            }
+          },
+          "secant_force_sign_changes": 2,
+          "signed_plateau_cv": 0.7479759822461836
+        },
+        "sum": {
+          "all_secant_forces_attractive": false,
+          "best_model_by_aicc": "linear_string",
+          "force_midpoints": [
+            11.0,
+            13.5,
+            16.5,
+            19.5,
+            22.5,
+            25.5,
+            28.5
+          ],
+          "force_secants": [
+            -0.5700015626105497,
+            0.3993782225386487,
+            -0.4870619805051983,
+            -0.7370893746051053,
+            -0.6580045791527785,
+            -0.3711631132390778,
+            -0.4073434359077055
+          ],
+          "inverse_square_supported": false,
+          "method": "adjacent secant force plus direct unweighted potential fits",
+          "minus_force_times_d2": [
+            68.9701890758765,
+            -72.78668105766873,
+            132.60262419254022,
+            280.2782346935913,
+            333.1148181960941,
+            241.34881438371033,
+            330.8647058160338
+          ],
+          "models": {
+            "constant": {
+              "aicc": 19.8712049307034,
+              "coefficient": 0.0,
+              "intercept": 4.080487748754239,
+              "sse": 68.7178385844108
+            },
+            "generic_power": {
+              "aicc": 14.619192654364255,
+              "attractive": true,
+              "coefficient": -169.20792781391597,
+              "force_exponent": 1.05,
+              "hit_scan_boundary": true,
+              "intercept": 150.37713699412862,
+              "jackknife_force_exponents": [
+                1.05,
+                1.05,
+                1.05,
+                1.05,
+                1.05,
+                1.05,
+                1.05,
+                1.05
+              ],
+              "jackknife_span": 0.0,
+              "rms": 1.1778603630540887,
+              "sse": 11.098840278831279
+            },
+            "inverse_distance": {
+              "aicc": 13.03622795793954,
+              "attractive": true,
+              "coefficient": -113.52452770906818,
+              "force_amplitude_C": 113.52452770906818,
+              "intercept": 10.682104216227662,
+              "loo_rms": 2.1274520828589942,
+              "rms": 1.5140137658895119,
+              "sse": 18.337901466423535
+            },
+            "linear_string": {
+              "aicc": 3.4779343503301625,
+              "attractive": true,
+              "coefficient": 0.4201215636970045,
+              "constant_force": -0.4201215636970045,
+              "intercept": -4.164397938799475,
+              "loo_rms": 1.0839087361597946,
+              "rms": 0.8330770841475904,
+              "sse": 5.552139425054811
+            },
+            "yukawa": {
+              "aicc": 18.647661777203844,
+              "attractive": true,
+              "coefficient": -113.66994905361106,
+              "decay_range": 300.0,
+              "hit_scan_boundary": true,
+              "intercept": 10.323758274989109,
+              "rms": 1.515096087549576,
+              "sse": 18.364129236064258
+            }
+          },
+          "secant_force_sign_changes": 2,
+          "signed_plateau_cv": 0.7479687236250379
+        }
+      },
+      "full_K_is_observably_load_bearing": true,
+      "max_abs_K12": 48.246676903029,
+      "max_arithmetic_residuals": {
+        "J_sign_evenness_residual": 0.0,
+        "K_condition_residual": 1.3322676295501878e-15,
+        "K_eigenvalue_residual": 0.0,
+        "K_symmetry_residual": 0.0,
+        "diagonal_only_relative_mutation": 0.46105470255864667,
+        "fixed_J_clock_residual": 0.0,
+        "static_energy_residual": 0.0,
+        "total_fixed_J_residual": 0.0
+      },
+      "max_pair_delta_residual": 0.0,
+      "max_reported_lorentz_residual": 8.881784197001252e-16,
+      "max_self_subtracted_U_residual": 0.0,
+      "primary_exponent_compatibility_gate": true,
+      "reported_J_sign_control": 0.0,
+      "reported_all_gates_pass": false,
+      "reported_b_sign_control": 0.0,
+      "reported_b_zero_control": 1.4210854715202004e-14,
+      "reported_composition_spread": 0.00019864136024415837,
+      "reported_composition_spread_residual": 0.0,
+      "scope_disclosures": {
+        "canonical_composition_missing_is_disclosed": true,
+        "canonical_mass_dictionary_missing_is_disclosed": true,
+        "observed_G_missing_is_disclosed": true,
+        "refinement_missing_is_disclosed": true,
+        "stationary_or_reaction_force_missing_is_disclosed": true,
+        "status_is_explicit_ansatz_negative": true
+      },
+      "scope_disclosures_complete": true,
+      "sign_control_audit_scope": "J-evenness is independently exact for the audited quadratic fixed-J formula. The b-only number is a primary aggregate claim because the signed field curves are not part of the JSON claim surface.",
+      "single_delta_residual": 0.0,
+      "split_sign_controls_pass": true,
+      "split_sign_controls_present": true
+    },
+    "m5_boosted_clock_force_pilot_n24_anti.json": {
+      "all_K_positive_definite_recomputed": true,
+      "all_pairwise_composition_spreads": {
+        "12_vs_21": 0.001158925834095016,
+        "12_vs_sum": 0.0006134794325470305,
+        "21_vs_sum": 0.0005456134054611083
+      },
+      "any_independent_inverse_square_support": false,
+      "config": {
+        "boost": 0.08,
+        "boost_core": 3.0,
+        "boost_range": 8.0,
+        "box": 48.0,
+        "clock_radius": 7.0,
+        "current": 0.1,
+        "kind": "anti",
+        "n": 24,
+        "separations": [
+          10.0,
+          12.0,
+          15.0,
+          18.0,
+          21.0,
+          24.0,
+          27.0,
+          30.0
+        ]
+      },
+      "corrected_max_pairwise_composition_spread": 0.001158925834095016,
+      "force_audits": {
+        "12": {
+          "all_secant_forces_attractive": false,
+          "best_model_by_aicc": "yukawa",
+          "force_midpoints": [
+            11.0,
+            13.5,
+            16.5,
+            19.5,
+            22.5,
+            25.5,
+            28.5
+          ],
+          "force_secants": [
+            1.318621669305811,
+            1.5301740349333055,
+            0.042942089227484104,
+            -0.25477987789196394,
+            -0.025225848565856523,
+            0.006947681454378814,
+            -0.047292653197975675
+          ],
+          "inverse_square_supported": false,
+          "method": "adjacent secant force plus direct unweighted potential fits",
+          "minus_force_times_d2": [
+            -159.55322198600314,
+            -278.8742178665949,
+            -11.690983792182546,
+            96.88004856841928,
+            12.770585836464864,
+            -4.517729865709824,
+            38.41345756005574
+          ],
+          "models": {
+            "constant": {
+              "aicc": 17.151696128980266,
+              "coefficient": 0.0,
+              "intercept": 6.601009601985561,
+              "sse": 48.91432138537234
+            },
+            "generic_power": {
+              "aicc": 7.741127616867349,
+              "attractive": false,
+              "coefficient": 438229.20016175625,
+              "force_exponent": 5.782985444850075,
+              "hit_scan_boundary": false,
+              "intercept": 5.084332813610425,
+              "jackknife_force_exponents": [
+                20.0,
+                20.0,
+                4.750825458729388,
+                5.636399855741305,
+                5.766253357415422,
+                5.690792585485636,
+                5.644448632746075,
+                5.531671140110821
+              ],
+              "jackknife_span": 15.249174541270612,
+              "rms": 0.7663015456746275,
+              "sse": 4.697744471226585
+            },
+            "inverse_distance": {
+              "aicc": 11.364211907436388,
+              "attractive": false,
+              "coefficient": 93.30914021670317,
+              "force_amplitude_C": -93.30914021670317,
+              "intercept": 1.174947331116761,
+              "loo_rms": 1.9642207735724664,
+              "rms": 1.3637840751508838,
+              "sse": 14.879256029081212
+            },
+            "linear_string": {
+              "aicc": 16.40335660174297,
+              "attractive": false,
+              "coefficient": -0.24212275561077334,
+              "constant_force": 0.24212275561077334,
+              "intercept": 11.352668680846987,
+              "loo_rms": 2.63994950802868,
+              "rms": 1.8686379333989487,
+              "sse": 27.93446180909995
+            },
+            "yukawa": {
+              "aicc": 6.622822056675377,
+              "attractive": false,
+              "coefficient": 2061.623924918117,
+              "decay_range": 2.975178365815419,
+              "hit_scan_boundary": false,
+              "intercept": 5.166309481229193,
+              "rms": 0.7145704961578611,
+              "sse": 4.084887951834334
+            }
+          },
+          "secant_force_sign_changes": 3,
+          "signed_plateau_cv": 2.742460964518275
+        },
+        "21": {
+          "all_secant_forces_attractive": false,
+          "best_model_by_aicc": "yukawa",
+          "force_midpoints": [
+            11.0,
+            13.5,
+            16.5,
+            19.5,
+            22.5,
+            25.5,
+            28.5
+          ],
+          "force_secants": [
+            1.3136161795375596,
+            1.5272794971217671,
+            0.04237519076748342,
+            -0.2548135190725643,
+            -0.025226311412865243,
+            0.00694767966826267,
+            -0.047292653198565425
+          ],
+          "inverse_square_supported": false,
+          "method": "adjacent secant force plus direct unweighted potential fits",
+          "minus_force_times_d2": [
+            -158.9475577240447,
+            -278.34668835044204,
+            -11.536645686447361,
+            96.89284062734257,
+            12.77082015276303,
+            -4.517728704287801,
+            38.413457560534766
+          ],
+          "models": {
+            "constant": {
+              "aicc": 17.107012600982348,
+              "coefficient": 0.0,
+              "intercept": 6.596898231787993,
+              "sse": 48.64187490440037
+            },
+            "generic_power": {
+              "aicc": 7.725222981241821,
+              "attractive": false,
+              "coefficient": 438054.924938443,
+              "force_exponent": 5.7841102481577575,
+              "hit_scan_boundary": false,
+              "intercept": 5.084967595813916,
+              "jackknife_force_exponents": [
+                20.0,
+                20.0,
+                4.750443805866806,
+                5.637416752738326,
+                5.767306167205905,
+                5.691749633775139,
+                5.645413057270983,
+                5.532476692930109
+              ],
+              "jackknife_span": 15.249556194133195,
+              "rms": 0.7655401899672771,
+              "sse": 4.688414259641078
+            },
+            "inverse_distance": {
+              "aicc": 11.331561344427358,
+              "attractive": false,
+              "coefficient": 93.01829658697572,
+              "force_amplitude_C": -93.01829658697572,
+              "intercept": 1.1877489411730207,
+              "loo_rms": 1.959766089780801,
+              "rms": 1.361003892951963,
+              "sse": 14.818652773043187
+            },
+            "linear_string": {
+              "aicc": 16.364802418014193,
+              "attractive": false,
+              "coefficient": -0.24132428340384335,
+              "constant_force": 0.24132428340384335,
+              "intercept": 11.332887293588417,
+              "loo_rms": 2.6333649227265346,
+              "rms": 1.8641406158872806,
+              "sse": 27.800161886404876
+            },
+            "yukawa": {
+              "aicc": 6.609308388352755,
+              "attractive": false,
+              "coefficient": 2055.50872745636,
+              "decay_range": 2.975178365815419,
+              "hit_scan_boundary": false,
+              "intercept": 5.1664537244976865,
+              "rms": 0.7139672216654417,
+              "sse": 4.07799354890136
+            }
+          },
+          "secant_force_sign_changes": 3,
+          "signed_plateau_cv": 2.7490361205928067
+        },
+        "sum": {
+          "all_secant_forces_attractive": false,
+          "best_model_by_aicc": "yukawa",
+          "force_midpoints": [
+            11.0,
+            13.5,
+            16.5,
+            19.5,
+            22.5,
+            25.5,
+            28.5
+          ],
+          "force_secants": [
+            1.316093073163648,
+            1.5286178661481309,
+            0.04261494192967182,
+            -0.2547981037997277,
+            -0.025226083458028608,
+            0.006947680562182275,
+            -0.047292653198263444
+          ],
+          "inverse_square_supported": false,
+          "method": "adjacent secant force plus direct unweighted potential fits",
+          "minus_force_times_d2": [
+            -159.24726185280142,
+            -278.5906061054969,
+            -11.601917940353154,
+            96.88697896984647,
+            12.770704750626983,
+            -4.5177292855590245,
+            38.41345756028948
+          ],
+          "models": {
+            "constant": {
+              "aicc": 17.128123304252725,
+              "coefficient": 0.0,
+              "intercept": 6.598814504358435,
+              "sse": 48.77040243492992
+            },
+            "generic_power": {
+              "aicc": 7.732335322326087,
+              "attractive": false,
+              "coefficient": 438353.57186055055,
+              "force_exponent": 5.783792292363555,
+              "hit_scan_boundary": false,
+              "intercept": 5.084682329443709,
+              "jackknife_force_exponents": [
+                20.0,
+                20.0,
+                4.750815021689678,
+                5.637175545839367,
+                5.767017270580634,
+                5.691504316607453,
+                5.645168460998532,
+                5.532311956954635
+              ],
+              "jackknife_span": 15.249184978310321,
+              "rms": 0.7658805645475985,
+              "sse": 4.692584313213985
+            },
+            "inverse_distance": {
+              "aicc": 11.347242143935754,
+              "attractive": false,
+              "coefficient": 93.15495061031548,
+              "force_amplitude_C": -93.15495061031548,
+              "intercept": 1.1817185834510353,
+              "loo_rms": 1.961932068811678,
+              "rms": 1.3623383986097322,
+              "sse": 14.84772729861223
+            },
+            "linear_string": {
+              "aicc": 16.383172720830427,
+              "attractive": false,
+              "coefficient": -0.2416980910860874,
+              "constant_force": 0.2416980910860874,
+              "intercept": 11.342139541922897,
+              "loo_rms": 2.636509039613553,
+              "rms": 1.8662821467702329,
+              "sse": 27.864072410826473
+            },
+            "yukawa": {
+              "aicc": 6.61527578555232,
+              "attractive": false,
+              "coefficient": 2058.400679389038,
+              "decay_range": 2.975178365815419,
+              "hit_scan_boundary": false,
+              "intercept": 5.166357465230052,
+              "rms": 0.7142335542033025,
+              "sse": 4.081036559599054
+            }
+          },
+          "secant_force_sign_changes": 3,
+          "signed_plateau_cv": 2.7459347047879668
+        }
+      },
+      "full_K_is_observably_load_bearing": true,
+      "max_abs_K12": 21.753817017895443,
+      "max_arithmetic_residuals": {
+        "J_sign_evenness_residual": 0.0,
+        "K_condition_residual": 8.881784197001252e-16,
+        "K_eigenvalue_residual": 0.0,
+        "K_symmetry_residual": 0.0,
+        "diagonal_only_relative_mutation": 0.40592604832881635,
+        "fixed_J_clock_residual": 0.0,
+        "static_energy_residual": 0.0,
+        "total_fixed_J_residual": 0.0
+      },
+      "max_pair_delta_residual": 0.0,
+      "max_reported_lorentz_residual": 8.881784197001252e-16,
+      "max_self_subtracted_U_residual": 0.0,
+      "primary_exponent_compatibility_gate": false,
+      "reported_J_sign_control": 0.0,
+      "reported_all_gates_pass": false,
+      "reported_b_sign_control": 0.0,
+      "reported_b_zero_control": 0.0,
+      "reported_composition_spread": 0.001158925834095016,
+      "reported_composition_spread_residual": 0.0,
+      "scope_disclosures": {
+        "canonical_composition_missing_is_disclosed": true,
+        "canonical_mass_dictionary_missing_is_disclosed": true,
+        "observed_G_missing_is_disclosed": true,
+        "refinement_missing_is_disclosed": true,
+        "stationary_or_reaction_force_missing_is_disclosed": true,
+        "status_is_explicit_ansatz_negative": true
+      },
+      "scope_disclosures_complete": true,
+      "sign_control_audit_scope": "J-evenness is independently exact for the audited quadratic fixed-J formula. The b-only number is a primary aggregate claim because the signed field curves are not part of the JSON claim surface.",
+      "single_delta_residual": 0.0,
+      "split_sign_controls_pass": true,
+      "split_sign_controls_present": true
+    }
+  },
+  "equations": {
+    "fixed_J": "J=2 K omega; E_clock=omega.T K omega=(1/4) J.T K^-1 J",
+    "force": "F_secant=-(U_(i+1)-U_i)/(d_(i+1)-d_i)",
+    "interaction": "U(d)=Delta E_pair(d)-2 Delta E_single",
+    "lorentz": "Q.T eta Q = eta, det(Q)=1",
+    "two_flow_inertia": "K_ab = 4 h^3 sum_i <[a_a,A_i]_eta,[a_b,A_i]_eta>_eta"
+  },
+  "independence": {
+    "algebra_route": "scipy general matrix exponential plus independent eta polarization",
+    "claim_inputs": [
+      "m5_boosted_clock_force_pilot_n16_anti.json",
+      "m5_boosted_clock_force_pilot_n16_same.json",
+      "m5_boosted_clock_force_pilot_n24_anti.json"
+    ],
+    "force_route": "adjacent secants plus direct potential fits; no spline derivative or log-force fit",
+    "method_note_audited": "findings/m5_boosted_clock_force_note.md",
+    "primary_modules_imported": []
+  },
+  "independent_algebra": {
+    "so13": {
+      "all_compositions_are_so13": true,
+      "half_rapidity_order_difference_ratio": 0.24930207956498973,
+      "max_determinant_error": 6.661338147750939e-16,
+      "max_lorentz_residual": 8.881784197001252e-16,
+      "max_single_boost_inverse_residual": 4.440892098500626e-16,
+      "ordered_compositions_are_genuinely_distinct": true,
+      "ordered_compositions_do_not_commute_norm": 0.00908477744719301,
+      "reversed_order_global_sign_is_inverse_residual": 3.1616709701834717e-16,
+      "same_order_global_sign_is_not_inverse_norm": 0.009084777447193007,
+      "summed_rapidity_swap_residual": 0.0
+    },
+    "two_flow_and_fixed_J": {
+      "fixed_J_quarter_identity_confirmed": true,
+      "full_K_identity_confirmed": true,
+      "largest_diagonal_only_mutation_relative_effect": 14.597186339112975,
+      "max_J_minus_2Komega_residual": 8.881784197001252e-16,
+      "max_K_symmetry_residual": 0.0,
+      "max_fixed_J_energy_residual": 8.881784197001252e-16,
+      "max_polarization_relative_residual": 8.659739592076221e-15,
+      "max_stationarity_residual": 8.881784197001252e-16
+    }
+  },
+  "interpretation_guardrails": [
+    "Do not treat force_exponent_compatible_with_2_at_2sigma alone as affirmative evidence: the broad N16 intervals contain two while attraction, precision, and plateau gates fail.",
+    "The separate b-only control is auditable here only as a stored aggregate; retaining signed control curves would permit full no-import recomputation."
+  ],
+  "method_note": {
+    "equation_fragments_missing": [],
+    "equations_match_independent_derivation": true,
+    "fixed_current_vector_is_explicit": true,
+    "maximum_pairwise_0p18_percent_claim_is_explicit": true,
+    "maximum_recomputed_pairwise_composition_spread": 0.0017913878359511414,
+    "overstrong_refinement_sentence_present": false,
+    "reason": "The equations, fixed-current convention, maximum-pairwise composition summary, ansatz-level scope, and no-continuum-verdict wording match the independent audit.",
+    "scope_checks": {
+      "calls_instrument_ansatz_level": true,
+      "disclaims_continuum_verdict": true,
+      "requires_owner_state": true,
+      "says_no_models_row_change": true,
+      "says_not_newton_measurement": true,
+      "separates_electric_topological_channel": true
+    },
+    "that_composition_claim_matches_rounding": true,
+    "verdict": "CONFIRMED"
+  },
+  "overall": {
+    "ansatz_level_negative_diagnostic": "CONFIRMED",
+    "inverse_square_positive_evidence": "REFUTED",
+    "mathematical_arithmetic": "CONFIRMED",
+    "sign_and_composition_controls": "CONFIRMED"
+  },
+  "remaining_scientific_frontier": [
+    "Supply a model-owner-approved two-center composition and canonical local-clock mass dictionary.",
+    "Add a stationary constrained or reaction-force estimator and h/box/profile/window refinement before any Newton-limit claim."
+  ],
+  "required_fixes": [],
+  "resolved_fixes": [
+    "The JSONs now store separate b-only and J-only sign controls.",
+    "composition_spread_rel_l2 is now the maximum over all three pairwise curve differences relative to the primary sum curve.",
+    "The note states J=(j,j), j=0.1 and reports the corrected maximum pairwise spread as 0.18%.",
+    "The note labels the instrument ansatz-level and says refinement was not pursued and no continuum verdict is claimed.",
+    "The N24 non-finite exponent uncertainty is serialized as null, not non-standard JSON NaN."
+  ],
+  "status": "independent adversarial audit of an ansatz-level negative diagnostic"
+}
