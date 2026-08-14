@@ -1,0 +1,1095 @@
+{
+  "audit": {
+    "date": "2026-08-14",
+    "independence": "No primary string-tension module, pilot, analyzer, or legacy M5 instrument is imported. Only tracked JSON records are consumed.",
+    "precision": "numpy float64"
+  },
+  "gradient_checks": {
+    "precision": "numpy float64",
+    "grid": {
+      "n": 5,
+      "h": 0.8
+    },
+    "physical": {
+      "finite_difference": 0.012317451178814331,
+      "analytic": 0.012317451184965834,
+      "relative_error": 4.994136226551173e-10
+    },
+    "penalty": {
+      "finite_difference": 0.02028924250829789,
+      "analytic": 0.020289242118587753,
+      "relative_error": 1.9207722295713935e-08
+    },
+    "augmented": {
+      "finite_difference": 0.032606693789460905,
+      "analytic": 0.032606693303553584,
+      "relative_error": 1.490207269897299e-08
+    },
+    "mutations": {
+      "physical_gradient_scaled_0p9": {
+        "finite_difference": 0.012317451178814331,
+        "analytic": 0.01108570606646925,
+        "relative_error": 0.09999999955052788
+      },
+      "penalty_gradient_missing_h3": {
+        "finite_difference": 0.02028924250829789,
+        "analytic": 0.0396274260128667,
+        "relative_error": 0.48799999016564594
+      },
+      "both_mutations_rejected": true
+    },
+    "all_correct_gradients_rel_lt_2e-7": true
+  },
+  "reaction_check": {
+    "step": 0.225,
+    "analytic": 16.312284025717585,
+    "five_point": 16.31224402674541,
+    "three_point_alternative": 16.30166202399301,
+    "five_point_relative_error": 2.4520767361877665e-06,
+    "three_point_relative_error": 0.0006511658151505661,
+    "five_point_more_accurate_than_three_point": true,
+    "five_point_rel_lt_1e-3": true,
+    "sign_flip_mutation_relative_error": 1.9999975479232637,
+    "sign_flip_mutation_rejected": true
+  },
+  "common_boundary": {
+    "definition": "The independently reconstructed outer texture fixes the rational-map separation to d_boundary=0 for every constrained-separation row.",
+    "comparisons": {
+      "h_n16": {
+        "d_boundary": 0.0,
+        "number_of_separation_rows": 5,
+        "maximum_reconstructed_difference": 0.0,
+        "frobenius_norm": 66.81796165702752
+      },
+      "h_n24": {
+        "d_boundary": 0.0,
+        "number_of_separation_rows": 5,
+        "maximum_reconstructed_difference": 0.0,
+        "frobenius_norm": 122.75243378442643
+      },
+      "h_n32": {
+        "d_boundary": 0.0,
+        "number_of_separation_rows": 5,
+        "maximum_reconstructed_difference": 0.0,
+        "frobenius_norm": 188.9897351709875
+      },
+      "kappa_0p3": {
+        "d_boundary": 0.0,
+        "number_of_separation_rows": 5,
+        "maximum_reconstructed_difference": 0.0,
+        "frobenius_norm": 66.81796165702752
+      },
+      "kappa_3": {
+        "d_boundary": 0.0,
+        "number_of_separation_rows": 5,
+        "maximum_reconstructed_difference": 0.0,
+        "frobenius_norm": 66.81796165702752
+      },
+      "support_3p5": {
+        "d_boundary": 0.0,
+        "number_of_separation_rows": 5,
+        "maximum_reconstructed_difference": 0.0,
+        "frobenius_norm": 66.81796165702752
+      },
+      "box_60": {
+        "d_boundary": 0.0,
+        "number_of_separation_rows": 5,
+        "maximum_reconstructed_difference": 0.0,
+        "frobenius_norm": 93.38094023943002
+      },
+      "cores": {
+        "d_boundary": 0.0,
+        "number_of_separation_rows": 5,
+        "maximum_reconstructed_difference": 0.0,
+        "frobenius_norm": 66.81796165702752
+      }
+    },
+    "all_reconstructed_rows_exactly_common": true,
+    "raw_boundary_fingerprint_stored_per_row": false,
+    "qualification": "The static construction is exactly common, but the pilot JSON has no raw boundary fingerprint. The moving penalty is also nonzero on fixed shell cells."
+  },
+  "smoothness": {
+    "probe_radius": 1e-08,
+    "azimuths": [
+      0.0,
+      0.7853981633974483
+    ],
+    "records": [
+      {
+        "h": 3.0,
+        "end_softness": 3.0,
+        "d": 12.0,
+        "axis_azimuthal_jump_max": 0.06673337209057464,
+        "z_at_max": 2.75,
+        "axis_azimuthal_jump_at_center": 0.03194084429466962
+      },
+      {
+        "h": 3.0,
+        "end_softness": 3.0,
+        "d": 18.0,
+        "axis_azimuthal_jump_max": 0.048040974480786,
+        "z_at_max": -5.61,
+        "axis_azimuthal_jump_at_center": 0.004882395542212426
+      },
+      {
+        "h": 3.0,
+        "end_softness": 3.0,
+        "d": 24.0,
+        "axis_azimuthal_jump_max": 0.03776022187478726,
+        "z_at_max": -8.64,
+        "axis_azimuthal_jump_at_center": 0.0006639489606822625
+      },
+      {
+        "h": 2.0,
+        "end_softness": 2.0,
+        "d": 12.0,
+        "axis_azimuthal_jump_max": 0.027510015572158857,
+        "z_at_max": 3.4800000000000004,
+        "axis_azimuthal_jump_at_center": 0.00439101241517377
+      },
+      {
+        "h": 2.0,
+        "end_softness": 2.0,
+        "d": 18.0,
+        "axis_azimuthal_jump_max": 0.019634570128664947,
+        "z_at_max": -6.48,
+        "axis_azimuthal_jump_at_center": 0.00024365262701350442
+      },
+      {
+        "h": 2.0,
+        "end_softness": 2.0,
+        "d": 24.0,
+        "axis_azimuthal_jump_max": 0.0157801814375223,
+        "z_at_max": -9.56,
+        "axis_azimuthal_jump_at_center": 1.2164654105528094e-05
+      },
+      {
+        "h": 1.5,
+        "end_softness": 1.75,
+        "d": 12.0,
+        "axis_azimuthal_jump_max": 0.019995625688971508,
+        "z_at_max": -3.71,
+        "axis_azimuthal_jump_at_center": 0.0018660824460289072
+      },
+      {
+        "h": 1.5,
+        "end_softness": 1.75,
+        "d": 18.0,
+        "axis_azimuthal_jump_max": 0.014311229512732688,
+        "z_at_max": -6.75,
+        "axis_azimuthal_jump_at_center": 6.736452548129452e-05
+      },
+      {
+        "h": 1.5,
+        "end_softness": 1.75,
+        "d": 24.0,
+        "axis_azimuthal_jump_max": 0.01167075609124405,
+        "z_at_max": -9.84,
+        "axis_azimuthal_jump_at_center": 2.1907717206459136e-06
+      },
+      {
+        "h": 0.75,
+        "end_softness": 1.75,
+        "d": 12.0,
+        "axis_azimuthal_jump_max": 0.019995625688971508,
+        "z_at_max": -3.71,
+        "axis_azimuthal_jump_at_center": 0.0018660824460289072
+      },
+      {
+        "h": 0.75,
+        "end_softness": 1.75,
+        "d": 18.0,
+        "axis_azimuthal_jump_max": 0.014311229512732688,
+        "z_at_max": -6.75,
+        "axis_azimuthal_jump_at_center": 6.736452548129452e-05
+      },
+      {
+        "h": 0.75,
+        "end_softness": 1.75,
+        "d": 24.0,
+        "axis_azimuthal_jump_max": 0.01167075609124405,
+        "z_at_max": -9.84,
+        "axis_azimuthal_jump_at_center": 2.1907717206459136e-06
+      }
+    ],
+    "finest_max_jump": 0.019995625688971508,
+    "smooth_target_axis_limit_lt_1e-6": false,
+    "finding": "The finite-tanh blend leaves a nonzero azimuth-dependent tensor limit on parts of the inter-core axis; the initial target is not a smooth continuum field."
+  },
+  "data_recomputation": {
+    "records": {
+      "h_n16": {
+        "source": "m5_string_tension_pilot_n16_tube_k1.json",
+        "configuration_matches_expected": true,
+        "all_rows_f_tol": true,
+        "maximum_fmax": 9.94645166162261e-05,
+        "maximum_fmax_over_h3": 3.6838709857861517e-06,
+        "augmented_fit": {
+          "C": 11.54505911460154,
+          "A": 3.509314109539826,
+          "sigma": 0.16725705335070737,
+          "residual_rms": 0.004182302332395717,
+          "predicted_derivative": [
+            0.14288681647890303,
+            0.15166010175275257,
+            0.15642583696323878,
+            0.15929942498440391,
+            0.16116449413275627
+          ],
+          "design_condition_number": 6250.137541226776
+        },
+        "physical_fit": {
+          "C": 11.58029698072374,
+          "A": 0.2169652854633637,
+          "sigma": 0.12778831836667778,
+          "residual_rms": 0.0014895446203131884,
+          "predicted_derivative": [
+            0.1262816149954044,
+            0.12682402820906283,
+            0.12711867242388963,
+            0.12729633359238443,
+            0.12741164252385945
+          ],
+          "design_condition_number": 6250.137541226776
+        },
+        "reported_augmented_sigma": 0.16725705335070612,
+        "reported_physical_sigma": 0.12778831836667734,
+        "augmented_sigma_absolute_disagreement": 1.2490009027033011e-15,
+        "alternative_curve_checks": {
+          "finite_difference_derivative": [
+            0.14842485938561545,
+            0.15137902279613277,
+            0.15420158188464525,
+            0.15972224291009626,
+            0.16807261019449005
+          ],
+          "reaction_vs_nonparametric_derivative_rel_l2": 0.010553393708820085,
+          "energy_increments": [
+            0.4497058232726232,
+            0.4585683135041734,
+            0.46664117780369807,
+            0.49169227965687945
+          ],
+          "trapezoid_reaction_integrals": [
+            0.448604894539849,
+            0.45505015024208795,
+            0.4673514197405391,
+            0.4951830787245058
+          ],
+          "reaction_integral_rel_l2": 0.005489624111275707,
+          "leave_one_out_cornell_sigmas": [
+            0.17439335005052112,
+            0.16912956826642553,
+            0.16742694264447236,
+            0.16672304607743182,
+            0.16033078974606793
+          ],
+          "leave_one_out_sigma_span_relative_to_full": 0.0840775322937597
+        },
+        "constraint_fraction": 0.2359765055843169,
+        "has_measured_core_positions": false
+      },
+      "h_n24": {
+        "source": "m5_string_tension_pilot_n24_tube_k1.json",
+        "configuration_matches_expected": true,
+        "all_rows_f_tol": true,
+        "maximum_fmax": 9.949793008321697e-05,
+        "maximum_fmax_over_h3": 1.2437241260402122e-05,
+        "augmented_fit": {
+          "C": 11.346400811587394,
+          "A": 2.070353321435094,
+          "sigma": 0.15914033191205076,
+          "residual_rms": 0.0008599136813072859,
+          "predicted_derivative": [
+            0.14476287829097373,
+            0.14993876159456146,
+            0.1527503525249054,
+            0.15444565317863784,
+            0.1555459685067815
+          ],
+          "design_condition_number": 6250.137541226776
+        },
+        "physical_fit": {
+          "C": 11.073429701803121,
+          "A": 2.127903099730385,
+          "sigma": 0.13429021387529602,
+          "residual_rms": 0.0005870461373527733,
+          "predicted_derivative": [
+            0.11951310901605723,
+            0.1248328667653832,
+            0.12772261171563434,
+            0.12946503677840174,
+            0.13059593766048633
+          ],
+          "design_condition_number": 6250.137541226776
+        },
+        "reported_augmented_sigma": 0.15914033191204924,
+        "reported_physical_sigma": 0.13429021387529266,
+        "augmented_sigma_absolute_disagreement": 1.5265566588595902e-15,
+        "alternative_curve_checks": {
+          "finite_difference_derivative": [
+            0.1469046766219675,
+            0.14954704700330476,
+            0.15218087716362216,
+            0.15454961546054471,
+            0.15666180211509229
+          ],
+          "reaction_vs_nonparametric_derivative_rel_l2": 0.002076952836245334,
+          "energy_increments": [
+            0.44467758543791014,
+            0.4526046965819184,
+            0.4604805663998146,
+            0.46681712636345374
+          ],
+          "trapezoid_reaction_integrals": [
+            0.4438925589642,
+            0.45286309780554507,
+            0.46001589866423076,
+            0.46644192156113523
+          ],
+          "reaction_integral_rel_l2": 0.0011175210539147574,
+          "leave_one_out_cornell_sigmas": [
+            0.1609134009004127,
+            0.15967397168000996,
+            0.15889129020478251,
+            0.15906157615019767,
+            0.15789504801008783
+          ],
+          "leave_one_out_sigma_span_relative_to_full": 0.01896661175743287
+        },
+        "constraint_fraction": 0.15615223204692202,
+        "has_measured_core_positions": false
+      },
+      "h_n32": {
+        "source": "m5_string_tension_pilot_n32_tube_k1.json",
+        "configuration_matches_expected": true,
+        "all_rows_f_tol": true,
+        "maximum_fmax": 9.938755340710076e-05,
+        "maximum_fmax_over_h3": 2.94481639724743e-05,
+        "augmented_fit": {
+          "C": 14.359792544610784,
+          "A": 2.267138098510751,
+          "sigma": 0.15937786158630343,
+          "residual_rms": 0.0014273868993353925,
+          "predicted_derivative": [
+            0.1436338470133121,
+            0.14930169225958898,
+            0.15238052177608508,
+            0.15423695886859198,
+            0.1554418579430556
+          ],
+          "design_condition_number": 6250.137541226776
+        },
+        "physical_fit": {
+          "C": 14.14218035892018,
+          "A": 2.154534077459981,
+          "sigma": 0.13360062055939162,
+          "residual_rms": 0.0012480615048134054,
+          "predicted_derivative": [
+            0.11863857835480841,
+            0.12402491354845838,
+            0.1269508240240213,
+            0.12871505575789507,
+            0.12986011000824582
+          ],
+          "design_condition_number": 6250.137541226776
+        },
+        "reported_augmented_sigma": 0.15937786158630196,
+        "reported_physical_sigma": 0.13360062055939056,
+        "augmented_sigma_absolute_disagreement": 1.4710455076283324e-15,
+        "alternative_curve_checks": {
+          "finite_difference_derivative": [
+            0.1459196178747848,
+            0.14902433781918667,
+            0.1515340849017477,
+            0.1543106272203083,
+            0.15794893763670892
+          ],
+          "reaction_vs_nonparametric_derivative_rel_l2": 0.007599110340477203,
+          "energy_increments": [
+            0.442415933540957,
+            0.45173009337416303,
+            0.4574744160363231,
+            0.4683893472855267
+          ],
+          "trapezoid_reaction_integrals": [
+            0.4405449942347488,
+            0.4489594921405586,
+            0.456472711179291,
+            0.46420775359527433
+          ],
+          "reaction_integral_rel_l2": 0.005983995512127313,
+          "leave_one_out_cornell_sigmas": [
+            0.1617155583509731,
+            0.15997642220391645,
+            0.15949668267627493,
+            0.1591912371866127,
+            0.15700581512015285
+          ],
+          "leave_one_out_sigma_span_relative_to_full": 0.029550799489613585
+        },
+        "constraint_fraction": 0.16173664755160103,
+        "has_measured_core_positions": false
+      },
+      "kappa_0p3": {
+        "source": "m5_string_tension_pilot_n16_tube_k0p3.json",
+        "configuration_matches_expected": true,
+        "all_rows_f_tol": true,
+        "maximum_fmax": 9.69792386383075e-05,
+        "maximum_fmax_over_h3": 3.591823653270648e-06,
+        "augmented_fit": {
+          "C": 11.282469423767063,
+          "A": 2.3686330732976075,
+          "sigma": 0.13144774527847317,
+          "residual_rms": 0.0012847796783773005,
+          "predicted_derivative": [
+            0.11499890449168422,
+            0.12092048717492825,
+            0.12413714937323364,
+            0.12607669522564413,
+            0.12733553508177592
+          ],
+          "design_condition_number": 6250.137541226776
+        },
+        "physical_fit": {
+          "C": 11.057192433919363,
+          "A": 1.701915799032768,
+          "sigma": 0.10409279244274887,
+          "residual_rms": 0.0010909870022329858,
+          "predicted_derivative": [
+            0.09227393272724353,
+            0.09652872222482546,
+            0.09883996590252428,
+            0.10023357294380836,
+            0.10113807751387253
+          ],
+          "design_condition_number": 6250.137541226776
+        },
+        "reported_augmented_sigma": 0.1314477452784731,
+        "reported_physical_sigma": 0.10409279244274654,
+        "augmented_sigma_absolute_disagreement": 5.551115123125783e-17,
+        "alternative_curve_checks": {
+          "finite_difference_derivative": [
+            0.11741142327753318,
+            0.12057472321047798,
+            0.12333431342073749,
+            0.12616890745156648,
+            0.12948221502565094
+          ],
+          "reaction_vs_nonparametric_derivative_rel_l2": 0.004957020603750247,
+          "energy_increments": [
+            0.3569792197320165,
+            0.3664691195308514,
+            0.3735367609935736,
+            0.3834766837158252
+          ],
+          "trapezoid_reaction_integrals": [
+            0.3594935704884042,
+            0.3674716168507494,
+            0.37499530162355754,
+            0.38378400213219505
+          ],
+          "reaction_integral_rel_l2": 0.00417308254216761,
+          "leave_one_out_cornell_sigmas": [
+            0.1337474458460242,
+            0.13206894607574834,
+            0.13142680303319326,
+            0.13128967250608392,
+            0.12933932650265803
+          ],
+          "leave_one_out_sigma_span_relative_to_full": 0.033535146107128114
+        },
+        "constraint_fraction": 0.20810515066479532,
+        "has_measured_core_positions": false
+      },
+      "kappa_3": {
+        "source": "m5_string_tension_pilot_n16_tube_k3.json",
+        "configuration_matches_expected": true,
+        "all_rows_f_tol": true,
+        "maximum_fmax": 9.699329262131268e-05,
+        "maximum_fmax_over_h3": 3.592344171159729e-06,
+        "augmented_fit": {
+          "C": 11.060836111878507,
+          "A": 10.53116240907457,
+          "sigma": 0.2290162371422925,
+          "residual_rms": 0.01498466202195784,
+          "predicted_derivative": [
+            0.15588316485705242,
+            0.18221107087973887,
+            0.19651264945996358,
+            0.20513605027364268,
+            0.2107329690709825
+          ],
+          "design_condition_number": 6250.137541226776
+        },
+        "physical_fit": {
+          "C": 12.071779610856577,
+          "A": -0.1355975287976714,
+          "sigma": 0.1501272781798418,
+          "residual_rms": 0.0027163690041942736,
+          "predicted_derivative": [
+            0.1510689276853812,
+            0.150729933863387,
+            0.15054578907119265,
+            0.1504347555694057,
+            0.15036269055622667
+          ],
+          "design_condition_number": 6250.137541226776
+        },
+        "reported_augmented_sigma": 0.2290162371422916,
+        "reported_physical_sigma": 0.1501272781798407,
+        "augmented_sigma_absolute_disagreement": 8.881784197001252e-16,
+        "alternative_curve_checks": {
+          "finite_difference_derivative": [
+            0.176368448264419,
+            0.181294641563424,
+            0.1886471106904534,
+            0.2070731928537851,
+            0.234146612225393
+          ],
+          "reaction_vs_nonparametric_derivative_rel_l2": 0.034059051563831044,
+          "energy_increments": [
+            0.5364946347417661,
+            0.551273214638778,
+            0.5806094495039424,
+            0.661829707618768
+          ],
+          "trapezoid_reaction_integrals": [
+            0.5366018848661378,
+            0.5523167319590331,
+            0.5843661850565968,
+            0.6758568996024958
+          ],
+          "reaction_integral_rel_l2": 0.012453223833237268,
+          "leave_one_out_cornell_sigmas": [
+            0.2560776830946486,
+            0.23636656791537067,
+            0.22859766119052247,
+            0.22718800527131122,
+            0.2044867738077454
+          ],
+          "leave_one_out_sigma_span_relative_to_full": 0.22527184068109862
+        },
+        "constraint_fraction": 0.3444688461693454,
+        "has_measured_core_positions": false
+      },
+      "support_3p5": {
+        "source": "m5_string_tension_pilot_n16_tube_k1_pin3p5.json",
+        "configuration_matches_expected": true,
+        "all_rows_f_tol": true,
+        "maximum_fmax": 9.725624833300186e-05,
+        "maximum_fmax_over_h3": 3.6020832715926615e-06,
+        "augmented_fit": {
+          "C": 11.33633262306191,
+          "A": 2.2192471494294272,
+          "sigma": 0.10367520560579381,
+          "residual_rms": 0.0028570274006027943,
+          "predicted_derivative": [
+            0.08826376706808946,
+            0.09381188494166302,
+            0.09682567736681409,
+            0.0986428991445026,
+            0.09982234597136772
+          ],
+          "design_condition_number": 6250.137541226776
+        },
+        "physical_fit": {
+          "C": 11.39081101961592,
+          "A": -0.12057856082206303,
+          "sigma": 0.07829407955616267,
+          "residual_rms": 0.0021200093918893066,
+          "predicted_derivative": [
+            0.07913143067298256,
+            0.0788299842709274,
+            0.07866623560808263,
+            0.07856750032900182,
+            0.07850341733536764
+          ],
+          "design_condition_number": 6250.137541226776
+        },
+        "reported_augmented_sigma": 0.10367520560579403,
+        "reported_physical_sigma": 0.078294079556162,
+        "augmented_sigma_absolute_disagreement": 2.220446049250313e-16,
+        "alternative_curve_checks": {
+          "finite_difference_derivative": [
+            0.09276093205925973,
+            0.0934947288568851,
+            0.09530600856271221,
+            0.09910622781563531,
+            0.10381790370745225
+          ],
+          "reaction_vs_nonparametric_derivative_rel_l2": 0.012825266842560471,
+          "energy_increments": [
+            0.2793834913742188,
+            0.28158488176709184,
+            0.2902511696091814,
+            0.30438619728463046
+          ],
+          "trapezoid_reaction_integrals": [
+            0.2828907499862504,
+            0.28501228691085545,
+            0.29246689672744963,
+            0.30695417403585457
+          ],
+          "reaction_integral_rel_l2": 0.010313381885559471,
+          "leave_one_out_cornell_sigmas": [
+            0.10925382011497646,
+            0.10527208940687513,
+            0.10324127823777424,
+            0.10336268468234297,
+            0.0991862285085277
+          ],
+          "leave_one_out_sigma_span_relative_to_full": 0.09710703294603495
+        },
+        "constraint_fraction": 0.24481384822267216,
+        "has_measured_core_positions": false
+      },
+      "box_60": {
+        "source": "m5_string_tension_pilot_n20_tube_k1_box60.json",
+        "configuration_matches_expected": true,
+        "all_rows_f_tol": true,
+        "maximum_fmax": 9.820897325777584e-05,
+        "maximum_fmax_over_h3": 3.6373693799176235e-06,
+        "augmented_fit": {
+          "C": 10.995924469113122,
+          "A": 2.8797942749874315,
+          "sigma": 0.16477705511146992,
+          "residual_rms": 0.0014964446789350568,
+          "predicted_derivative": [
+            0.14477848375739055,
+            0.1519779694448591,
+            0.15588880117632353,
+            0.1582469093631991,
+            0.1597774122729501
+          ],
+          "design_condition_number": 6250.137541226776
+        },
+        "physical_fit": {
+          "C": 10.516439961921575,
+          "A": 3.105394024649817,
+          "sigma": 0.1420048034629127,
+          "residual_rms": 0.0015344291612241034,
+          "predicted_derivative": [
+            0.12043956718062229,
+            0.12820305224224685,
+            0.13242025400411697,
+            0.1349630936564505,
+            0.1366134943923401
+          ],
+          "design_condition_number": 6250.137541226776
+        },
+        "reported_augmented_sigma": 0.1647770551114683,
+        "reported_physical_sigma": 0.1420048034629125,
+        "augmented_sigma_absolute_disagreement": 1.609823385706477e-15,
+        "alternative_curve_checks": {
+          "finite_difference_derivative": [
+            0.14394792992809746,
+            0.1517368384929565,
+            0.1558983996987653,
+            0.15768692605846635,
+            0.16072976493111035
+          ],
+          "reaction_vs_nonparametric_derivative_rel_l2": 0.0357891270521492,
+          "energy_increments": [
+            0.4435271526315816,
+            0.46689387832615736,
+            0.46849651986643437,
+            0.4776250364843637
+          ],
+          "trapezoid_reaction_integrals": [
+            0.46639490906978254,
+            0.46960316362607135,
+            0.47304051035826594,
+            0.473706105206441
+          ],
+          "reaction_integral_rel_l2": 0.025626028467486784,
+          "leave_one_out_cornell_sigmas": [
+            0.16242410739710275,
+            0.1638764963495181,
+            0.16592678437291516,
+            0.16472989349960288,
+            0.16509182844825843
+          ],
+          "leave_one_out_sigma_span_relative_to_full": 0.021257067456648557
+        },
+        "constraint_fraction": 0.1382003801023877,
+        "has_measured_core_positions": false
+      },
+      "cores": {
+        "source": "m5_string_tension_pilot_n16_cores_k1.json",
+        "configuration_matches_expected": true,
+        "all_rows_f_tol": true,
+        "maximum_fmax": 9.729597315771635e-05,
+        "maximum_fmax_over_h3": 3.6035545613969018e-06,
+        "augmented_fit": {
+          "C": 26.033439930354618,
+          "A": 37.84957600670524,
+          "sigma": -0.49227075276204324,
+          "residual_rms": 0.11765948539680009,
+          "predicted_derivative": [
+            -0.7551150305863852,
+            -0.6604910905696221,
+            -0.6090904317950842,
+            -0.5780974557250936,
+            -0.5579818222181288
+          ],
+          "design_condition_number": 6250.137541226776
+        },
+        "physical_fit": {
+          "C": 16.15457560117507,
+          "A": 41.056874211566885,
+          "sigma": -0.17730178250968412,
+          "residual_rms": 0.04895250951824391,
+          "predicted_derivative": [
+            -0.4624189645344542,
+            -0.35977677900553695,
+            -0.3040205300762486,
+            -0.2704012705177723,
+            -0.24858107801587664
+          ],
+          "design_condition_number": 6250.137541226776
+        },
+        "reported_augmented_sigma": -0.492270752762036,
+        "reported_physical_sigma": -0.17730178250969014,
+        "augmented_sigma_absolute_disagreement": 7.216449660063518e-15,
+        "alternative_curve_checks": {
+          "finite_difference_derivative": [
+            -0.5784474186093762,
+            -0.6678191349110753,
+            -0.6657453582406833,
+            -0.5529080377721698,
+            -0.4207526664776253
+          ],
+          "reaction_vs_nonparametric_derivative_rel_l2": 0.05408290077860094,
+          "energy_increments": [
+            -1.8693998302806776,
+            -2.1375149791857737,
+            -1.856957170258326,
+            -1.4604910563746927
+          ],
+          "trapezoid_reaction_integrals": [
+            -1.8366934930469385,
+            -2.081381071794166,
+            -1.8558330215473786,
+            -1.4563177983605395
+          ],
+          "reaction_integral_rel_l2": 0.01762650524279206,
+          "leave_one_out_cornell_sigmas": [
+            -0.25123972180044407,
+            -0.4202831723585125,
+            -0.5237604274497897,
+            -0.5034146807409838,
+            -0.6654166990847538
+          ],
+          "leave_one_out_sigma_span_relative_to_full": 0.8413601152626612
+        },
+        "constraint_fraction": 0.6398287293834227,
+        "has_measured_core_positions": false
+      }
+    },
+    "h_ladder": {
+      "h": [
+        3.0,
+        2.0,
+        1.5
+      ],
+      "sigma": [
+        0.16725705335070737,
+        0.15914033191205076,
+        0.15937786158630343
+      ],
+      "linear_h2": {
+        "intercept": 0.1554796935393226,
+        "slope": 0.0012679453266291037,
+        "residual_rms": 0.001035664903344278
+      },
+      "fine_to_intercept_relative": 0.025071878894557715,
+      "constraint_end_softness": [
+        3.0,
+        2.0,
+        1.75
+      ],
+      "same_continuum_problem_across_h": false,
+      "maximum_fmax_over_h3": [
+        3.6838709857861517e-06,
+        1.2437241260402122e-05,
+        2.94481639724743e-05
+      ],
+      "stationarity_density_ratio": 7.993809795754819,
+      "stationarity_tolerance_scaled_across_h": false,
+      "warning": "end_softness=max(h, core_radius/2) changes the physical constraint across this ladder, and a fixed fmax loosens the force-density stop on finer grids; the three points are not a clean h refinement"
+    },
+    "kappa_ladder": {
+      "kappa": [
+        0.3,
+        1.0,
+        3.0
+      ],
+      "sigma": [
+        0.13144774527847317,
+        0.16725705335070737,
+        0.2290162371422925
+      ],
+      "linear_inverse_kappa": {
+        "intercept": 0.2195194480235372,
+        "slope": -0.028036566064101126,
+        "residual_rms": 0.017989864935711874
+      },
+      "kappa_1_vs_3_relative": 0.26967163796867766
+    },
+    "support_probe": {
+      "baseline_pin_radius": 4.5,
+      "probe_pin_radius": 3.5,
+      "baseline_sigma": 0.16725705335070737,
+      "probe_sigma": 0.10367520560579381,
+      "relative_shift": 0.38014449298944714
+    },
+    "box_probe": {
+      "baseline": {
+        "n": 16,
+        "L": 48.0,
+        "h": 3.0
+      },
+      "probe": {
+        "n": 20,
+        "L": 60.0,
+        "h": 3.0
+      },
+      "baseline_sigma": 0.16725705335070737,
+      "probe_sigma": 0.16477705511146992,
+      "relative_shift": 0.014827465805207897
+    },
+    "fixed_shell_penalty": {
+      "h_n16": {
+        "pin_shell_cells": 1352,
+        "end_softness": 3.0,
+        "energies": [
+          0.0016781887408624514,
+          0.004562976506580152,
+          0.012402967584478413,
+          0.03370778381352947,
+          0.09157454290203393
+        ],
+        "reactions": [
+          0.0005597612946536244,
+          0.0015210598348301464,
+          0.004133861432281861,
+          0.01123217655840399,
+          0.03049704236007164
+        ],
+        "sigma": 0.022741150880617615,
+        "fraction_of_reported_sigma": 0.13596527276451392
+      },
+      "h_n24": {
+        "pin_shell_cells": 3176,
+        "end_softness": 2.0,
+        "energies": [
+          2.77507272268064e-06,
+          1.2434141443151682e-05,
+          5.572220051243153e-05,
+          0.0002497243299363483,
+          0.0011191669600150818
+        ],
+        "reactions": [
+          1.3871738083519724e-06,
+          6.216580123754581e-06,
+          2.7860471077107238e-05,
+          0.00012486097906303962,
+          0.000559573299421845
+        ],
+        "sigma": 0.0003171788646048672,
+        "fraction_of_reported_sigma": 0.00199307655572919
+      },
+      "h_n32": {
+        "pin_shell_cells": 10816,
+        "end_softness": 1.75,
+        "energies": [
+          9.144691423593912e-07,
+          5.029591508283178e-06,
+          2.7866901948118146e-05,
+          0.00015466278640601753,
+          0.000858701915460857
+        ],
+        "reactions": [
+          5.1708746762241e-07,
+          2.8669847120876517e-06,
+          1.591526979082355e-05,
+          8.836826572770955e-05,
+          0.0004906687258009033
+        ],
+        "sigma": 0.0002499162428105745,
+        "fraction_of_reported_sigma": 0.001568073760829365
+      },
+      "box_60": {
+        "pin_shell_cells": 2168,
+        "end_softness": 3.0,
+        "energies": [
+          3.0737526160715685e-05,
+          8.357745870049233e-05,
+          0.00022719568144222296,
+          0.0006175827747974711,
+          0.001678747518076082
+        ],
+        "reactions": [
+          1.0252715420905244e-05,
+          2.7861659457862693e-05,
+          7.573265326766944e-05,
+          0.00020586000244626862,
+          0.0005595732861476465
+        ],
+        "sigma": 0.00041696559629530994,
+        "fraction_of_reported_sigma": 0.0025304833613711644
+      }
+    },
+    "separation_observable": {
+      "tube_rows_with_measured_core_positions": false,
+      "finding": "d_constraint controls the length of the imposed isotropic support; the JSON contains no post-relax pair-core positions or measured separation"
+    }
+  },
+  "neutral_no_core_counterexample": {
+    "construction": "Every field matrix is diagonal, so all spatial commutators vanish. Each free cell is the exact local minimum of T2 plus the tube penalty; the state has no charge-two boundary and no pair of cores.",
+    "number_of_constructed_core_centers": 0,
+    "maximum_free_gradient_component": 8.500145032286355e-16,
+    "physical_energies": [
+      2.6943295409613808,
+      3.099221395530574,
+      3.5031637200027084,
+      3.905382826881148,
+      4.297421192458387
+    ],
+    "augmented_energies": [
+      3.4624737722866588,
+      3.9391233844000335,
+      4.41535535420808,
+      4.8917913478407495,
+      5.377297619426673
+    ],
+    "reactions": [
+      0.15911180170542566,
+      0.15874171743852822,
+      0.15871432849974262,
+      0.15930874924158653,
+      0.1663527573730044
+    ],
+    "fit": {
+      "C": 1.47147277170856,
+      "A": 0.6341207838312669,
+      "sigma": 0.16157458491646487,
+      "residual_rms": 0.0017318735102432195,
+      "predicted_derivative": [
+        0.15717096836208108,
+        0.15875627032165923,
+        0.1596174220034054,
+        0.16013666930687015,
+        0.16047368077786892
+      ],
+      "design_condition_number": 6250.137541226776
+    },
+    "reaction_vs_curve_rel_l2": 0.017725127887096216,
+    "pilot_gates": {
+      "stationary_fmax_lt_1e-4": true,
+      "reaction_matches_curve_rel_l2_lt_0p15": true,
+      "positive_augmented_sigma": true
+    },
+    "all_pilot_gates_pass": true
+  },
+  "verdict_mutations": {
+    "method": "One load-bearing observable at a time is replaced by a value on the opposite side of its preregistered threshold; all unrelated values are held fixed.",
+    "mutated_values": {
+      "kappa_3_sigma": 0.16725705335070737,
+      "support_probe_sigma": 0.16725705335070737,
+      "box_probe_sigma": 0.12544279001303052,
+      "fine_physical_sigma": 0.15937786158630343,
+      "smoothness_axis_jump": 0.0,
+      "maximum_fmax_over_h3": [
+        3.6838709857861517e-06,
+        3.6838709857861517e-06,
+        3.6838709857861517e-06
+      ],
+      "constraint_end_softness": [
+        1.75,
+        1.75,
+        1.75
+      ],
+      "neutral_has_measured_pair_of_cores": false
+    },
+    "tests": {
+      "kappa3_sigma_replaced_by_baseline_flips_failed_gate": true,
+      "support_sigma_replaced_by_baseline_flips_failed_gate": true,
+      "box_sigma_shifted_by_25pct_flips_passing_gate": true,
+      "fine_physical_sigma_replaced_by_augmented_flips_constraint_gate": true,
+      "axis_jump_replaced_by_zero_flips_smoothness_gate": true,
+      "h3_scaled_force_tolerances_flip_stationarity_gate": true,
+      "fixed_softness_flips_common_problem_gate": true,
+      "explicit_core_presence_gate_rejects_neutral_counterexample": true
+    },
+    "all_targeted_verdicts_mutation_sensitive": true
+  },
+  "gates": {
+    "independent_physical_and_penalty_gradients_verified": true,
+    "five_point_reaction_verified": true,
+    "common_boundary_field_by_construction": true,
+    "comparison_configs_match_declared_axes": true,
+    "all_completed_rows_reach_declared_f_tol": true,
+    "stationarity_tolerance_scaled_across_h": false,
+    "smooth_initial_target": false,
+    "measured_inter_core_separation": false,
+    "h_ladder_holds_constraint_fixed": false,
+    "fine_to_h2_intercept_rel_lt_0p10": true,
+    "kappa_1_vs_3_rel_lt_0p10": false,
+    "support_shift_rel_lt_0p10": false,
+    "fixed_h_box_shift_rel_lt_0p10": true,
+    "fine_constraint_fraction_lt_0p10": false,
+    "moving_penalty_zero_on_fixed_boundary": false,
+    "pilot_gates_reject_neutral_no_core_counterexample": false,
+    "targeted_verdicts_mutation_sensitive": true,
+    "same_functional_cornell_unit_bridge": false
+  },
+  "instrument_grade_inter_core_tension_established": false,
+  "verdicts": [
+    {
+      "claim": "T2/symmetric physical and penalty gradients are implemented consistently",
+      "verdict": "CONFIRMED"
+    },
+    {
+      "claim": "The five-point fixed-field reaction differentiates the tube penalty",
+      "verdict": "CONFIRMED"
+    },
+    {
+      "claim": "The new initial pair target removes the continuum singular line",
+      "verdict": "REFUTED",
+      "reason": "The finite-tanh blend leaves a nonzero azimuth-dependent tensor limit on parts of the inter-core axis; the initial target is not a smooth continuum field."
+    },
+    {
+      "claim": "The favored tube branch measures force between two located cores",
+      "verdict": "REFUTED",
+      "reason": "d_constraint controls the length of the imposed isotropic support; the JSON contains no post-relax pair-core positions or measured separation"
+    },
+    {
+      "claim": "The completed endpoints meet one resolution-comparable stationarity bar",
+      "verdict": "QUALIFIED",
+      "reason": "Every row reaches fmax < 1e-4, but fmax/h^3 varies across the h ladder."
+    },
+    {
+      "claim": "The pilot establishes a support-, kappa-, grid-, and box-stable tension",
+      "verdict": "REFUTED",
+      "reason": "Multiple preregistered stability and interpretation gates fail."
+    },
+    {
+      "claim": "The pilot is useful as a disclosed constrained-tube cost experiment",
+      "verdict": "QUALIFIED",
+      "reason": "Its arithmetic and reaction derivative are reproducible, but the imposed tube is not yet an inter-core force observable."
+    }
+  ],
+  "required_fixes": [
+    "Constrain and locate two cores, not the full would-be string; store measured post-relax core positions and use their separation as the independent variable.",
+    "Replace the initial target with a field whose rho->0 tensor limit is azimuth independent, then store an endpoint smoothness/cross-stencil diagnostic.",
+    "Hold end_softness and the physical pin-shell definition fixed across the h ladder before fitting any h^2 intercept.",
+    "Exclude the moving penalty on fixed boundary cells from the objective/reaction, or compactly support it away from the shell and demonstrate a zero boundary contribution.",
+    "Resolve the failed kappa and support-radius shifts; two coarse support values do not define a support-independent limit.",
+    "Add a topologically trivial constrained negative control; the current three pilot gates accept the exact neutral commuting counterexample in this audit.",
+    "Store raw endpoint fields locally plus tracked core, charge, cross-stencil, and tighter-tolerance summaries so stationarity and smoothness can be audited on the measured states.",
+    "Scale the stopping criterion with the discrete variational measure, and replay at a tighter tolerance; fixed fmax=1e-4 is not a common force-density bar across h.",
+    "Keep the result in code units; no same-functional energy/length bridge to GeV/fm exists."
+  ]
+}

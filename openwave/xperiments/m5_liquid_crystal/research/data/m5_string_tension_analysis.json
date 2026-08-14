@@ -1,0 +1,129 @@
+{
+  "status": "constrained-tube cost pilot; independent interpretation gates reject an inter-core tension reading",
+  "h_ladder": [
+    {
+      "n": 16,
+      "box": 48.0,
+      "h": 3.0,
+      "sigma_augmented": 0.16725705335070612,
+      "sigma_physical": 0.12778831836667734,
+      "reaction_vs_curve_rel_l2": 0.03515874107466008
+    },
+    {
+      "n": 24,
+      "box": 48.0,
+      "h": 2.0,
+      "sigma_augmented": 0.15914033191204924,
+      "sigma_physical": 0.13429021387529266,
+      "reaction_vs_curve_rel_l2": 0.005473478995128937
+    },
+    {
+      "n": 32,
+      "box": 48.0,
+      "h": 1.5,
+      "sigma_augmented": 0.15937786158630196,
+      "sigma_physical": 0.13360062055939056,
+      "reaction_vs_curve_rel_l2": 0.007171773404872576
+    }
+  ],
+  "h2_extrapolation_augmented": {
+    "intercept": 0.15547969353932103,
+    "slope": 0.001267945326629125,
+    "residual_rms": 0.0010356649033443255,
+    "predicted": [
+      0.16689120147898315,
+      0.16055147484583754,
+      0.15833257052423658
+    ]
+  },
+  "h2_extrapolation_physical": {
+    "intercept": 0.13676308995077022,
+    "slope": -0.0009580404623573887,
+    "residual_rms": 0.000997605937704732,
+    "predicted": [
+      0.1281407257895537,
+      0.13293092810134066,
+      0.13460749891046608
+    ]
+  },
+  "fine_to_h2_intercept_relative": 0.0250718788945585,
+  "kappa_ladder": [
+    {
+      "kappa": 0.3,
+      "sigma_augmented": 0.1314477452784731,
+      "sigma_physical": 0.10409279244274654
+    },
+    {
+      "kappa": 1.0,
+      "sigma_augmented": 0.16725705335070612,
+      "sigma_physical": 0.12778831836667734
+    },
+    {
+      "kappa": 3.0,
+      "sigma_augmented": 0.2290162371422916,
+      "sigma_physical": 0.1501272781798407
+    }
+  ],
+  "linear_in_inverse_kappa_diagnostic": {
+    "intercept": 0.21951944802353596,
+    "slope": -0.028036566064100762,
+    "residual_rms": 0.01798986493571212,
+    "predicted": [
+      0.12606422780986676,
+      0.1914828819594352,
+      0.21017392600216903
+    ]
+  },
+  "kappa_1_vs_3_relative": 0.26967163796868027,
+  "fine_constraint_fraction": 0.16173664755159992,
+  "constraint_support_probe": {
+    "baseline_pin_radius": 4.5,
+    "probe_pin_radius": 3.5,
+    "baseline_sigma_augmented": 0.16725705335070612,
+    "probe_sigma_augmented": 0.10367520560579403,
+    "relative_shift": 0.38014449298944114
+  },
+  "fixed_h_box_probe": {
+    "baseline_n": 16,
+    "baseline_box": 48.0,
+    "probe_n": 20,
+    "probe_box": 60.0,
+    "h": 3.0,
+    "baseline_sigma_augmented": 0.16725705335070612,
+    "probe_sigma_augmented": 0.1647770551114683,
+    "relative_shift": 0.014827465805210166
+  },
+  "rejected_endpoint_only_candidate": {
+    "sigma_augmented": -0.492270752762036,
+    "reaction_vs_curve_rel_l2": 0.2023925876788349,
+    "gates": {
+      "all_rows_stationary": true,
+      "reaction_matches_curve_rel_l2_lt_0p15": false,
+      "positive_augmented_sigma": false
+    }
+  },
+  "cornell_conversion": {
+    "formula": "sigma_GeV_per_fm = sigma_code * E0_GeV / length0_fm",
+    "value": null,
+    "reason": "no energy/length calibration from the same T2 functional and state family"
+  },
+  "gates": {
+    "all_rows_stationary": true,
+    "all_reaction_vs_curve_rel_l2_lt_0p15": true,
+    "all_h_rung_sigmas_positive": true,
+    "fine_to_h2_intercept_rel_lt_0p10": true,
+    "kappa_1_vs_3_rel_lt_0p10": false,
+    "fine_constraint_fraction_lt_0p10": false,
+    "endpoint_only_candidate_rejected": true,
+    "fixed_h_box_shift_rel_lt_0p10": true,
+    "constraint_support_shift_rel_lt_0p10": false,
+    "smooth_continuum_pair_target": false,
+    "measured_post_relax_inter_core_separation": false,
+    "constraint_definition_fixed_across_h": false,
+    "resolution_scaled_stationarity_tolerance": false,
+    "topologically_trivial_counterexample_rejected": false,
+    "fixed_boundary_penalty_negligible_at_all_h": false,
+    "same_functional_cornell_unit_bridge_complete": false
+  },
+  "instrument_grade_tension_established": false
+}
