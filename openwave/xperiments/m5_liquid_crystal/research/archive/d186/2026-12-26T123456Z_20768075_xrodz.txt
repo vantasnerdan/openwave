@@ -1,0 +1,108 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20768075
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20768075
+author: xrodz
+posted: 2026-12-26T12:34:56Z
+version: as first posted
+sha256: 8cfcca4de4aa2a328b07a88f76c1da704a9c711e3773d8a606b6c4a17cd0c26b
+archived: 2026-12-26
+==== verbatim text below this line ====
+## M5.65 (parts T and N) and M5.78 (part Q): the results of the three runs
+
+### 1. What ran, and where the record is
+
+The three runs you named on 2026-12-24 ran on OpenWave as one go, on the plan posted on 2026-12-25 with your answers of that day. Every item that was launched ended, and no row was cut for the budget. Five rows of part N did not run, by the rule of its pilot (section 4). The spacing control on the ladder without the quadratic term was not met, and the comparisons between rows of part N were not met (sections 3 and 4); every other control was met at its first try. After the run each part was recomputed from the stored fields by an AI agent with code of its own; no number changed, and one finding of that recomputation changed what part Q may claim. No descent and no time evolution was run again, and the closing times of part N to a quarter of a unit rest on the run's own records. Three amendments were written after the plan was posted, and one ruling was made after the run (section 5).
+
+| Record On OpenWave | What It Holds |
+| --- | --- |
+| [the findings of parts T and N](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_65_findings.md) | the equations with their map to the code, every control, row, read and word, the plots |
+| [the findings of part Q](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_78_q_findings.md) | the same for the loop of a charge at rest, with the sector of every end |
+| what was checked, and by whom, for [parts T and N](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_65_findings.md#what-was-checked-and-by-whom) and for [part Q](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_78_q_findings.md#what-was-checked-and-by-whom) | the reads of the scripts before the run, the recomputations after it, and what they could not check |
+| [the review of parts T and N](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_65_task_details.md#task-review-2026-12-26-utc-parts-t-and-n) and [of part Q](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_78_task_details.md#task-review-2026-12-26-utc-part-q) | the short accounts, with the issues and the deviations from the plan |
+
+### 2. Part T: a straight half-turn line about the long axis
+
+| Read On | Word | The Numbers Behind It |
+| --- | --- | --- |
+| T40-12 (δ = 0.4, $`L_{1}`$ = 0.03, half-box 12, spacing 0.3), with the quadratic term, from one leaning start | UPRIGHT IS LOWEST | the end lay $`5.7 \times 10^{-12}`$, relative, from the upright end, with a lean of $`2.4 \times 10^{-7}`$ |
+| Z40-12, without the quadratic term, the upright start | LEAVES BY A BREAK OF THE GRID | 60.36 and 48.02 percent under its plateau at spacings 0.3 and 0.25; a largest change between neighboring nodes of 0.416 and 0.425, against δ/2 = 0.2 |
+| Z40-12, the four leaning starts | no word | 81.91 to 83.20 percent under the plateau with a lean of 0.291 to 0.297, each with a break; the word for a line that leaves by leaning asks for no break |
+
+The second word is, in the plan's own words, "a state the grid sets, and nothing is said by it about the continuum". On page 215 of version 6.0: the break of the upright start had a lean of zero and does not show a line that leans. The leaning starts fell with a lean and, at the cap, with a break, so the run gives no word for or against that page. A read made after the run, with no word: at iteration 100 the leaning starts lay 21 to 22 percent under the plateau at spacing 0.3 and 8 to 12 percent at 0.25, with a lean of 0.15 to 0.23 and a largest change between neighbors of 0.06 to 0.14; the first logged break is at iteration 200. All thirteen rows without the quadratic term were still falling at their cap of 10 000 iterations, each with a break, so no energy per length is stated without the quadratic term at any δ.
+
+The logarithm was met as a check of the instrument: the slope of the quadratic energy per length in the logarithm of the box, over $`\pi L_{1} \delta^{2}`$, read 0.9932 and 0.9971 on the box ladder. Beside your number, as a print without a word, with $`w_{2V}`$ the quadratic term and the potential per length over $`\pi L_{1} \delta^{2}`$:
+
+| Row | δ | $`\ln (H / r_{c})`$ | $`w_{2V}`$ | Your Number Over π/2 |
+| --- | --- | --- | --- | --- |
+| T40-12 | 0.4 | 2.465 | 3.317 | 3.425 |
+| T20-24 | 0.2 | 2.933 | 3.441 | 3.431 |
+| T10-48 | 0.1 | 3.083 | 3.533 | 3.438 |
+
+Your logarithm is ln 30 = 3.401. Over the eleven rows of this line with the quadratic term $`w_{2V}`$ runs from 2.164 to 3.722 with the box and δ. The constants beside the logarithm are not compared: your post does not say what the width of a core is against OpenWave's reader, these three rows reach 12 to 22 core radii and not 30, OpenWave's energy has a curvature term, and the box is a square with held faces.
+
+For the second run of your list of 2026-12-25, a charge and a line on one potential (δ = 0.3, $`L_{1}`$ = 0.03, half-box 12), in OpenWave's units:
+
+| Number | Value |
+| --- | --- |
+| b, the energy per length of the relaxed half-turn line of the long axis itself (the line about the short axis, not the line of the tables above), at spacings 0.3 and 0.25 | 0.305521 and 0.305886 |
+| its core radius by the reader | 0.307 and 0.308; at spacing 0.3 that is 2 percent above one spacing, and variants of the recomputation's reader gave 0.2785 to 0.3093 |
+| M, the energy of the charge at rest (part Q, spacing 0.375) | 22.7104 |
+| M²/b | 1688.1 and 1686.1 |
+
+It is not set against 2.76: with the quadratic term both M and b follow the box, the charge at rest on OpenWave's action is a closed loop and not a hedgehog whose core melts, and α in these units was not read.
+
+### 3. Part Q: the loop of a charge at rest, against the box
+
+Part Q reads one thing: whether the radius of the loop follows the box. It gives no word on which single term holds the loop. The word is read between the two largest boxes of a ladder, where the box grew by a half: SATURATES for a radius that changed by less than 5 percent, by the reader and by the second method; SCALES WITH THE BOX for a radius over the half-box that changed by less than 5 percent, by both; NEITHER for anything else.
+
+| Ladder | δ | $`L_{1}`$ | Radius Of The Loop (Half-Box) | Change Between The Two Largest | Word |
+| --- | --- | --- | --- | --- | --- |
+| QA | 0.05 | 0.03 | 3.293 (8), 3.293 (10), 3.389 (15), 3.389 (22.5) | 0.00 percent | SATURATES |
+| QB | 0.3 | 0.03 | 3.780 (6), 4.622 (9), 4.944 (12), 5.159 (18) | +4.36 percent; +4.55 by the second method | SATURATES, 0.45 points under the bar, a margin smaller than the step of the second method's search (1.8 to 1.9 percent of the radius); the radius still rising |
+| QE | 0.3 | 0.3 | 4.097 (6), 5.967 (9), 7.674 (12), 10.465 (18), 13.617 (27) | +30.12 percent | NEITHER |
+| QC | 0.3 | 0.01 | 3.753 (6), 4.408 (9), 4.723 (12), 4.872 (18) | +3.15 percent | none that stands: the ends at 9, 12 and 18 left the symmetric sector |
+| QD | 0.3 | 0.1 | 4.001 (6), 5.472 (9), 6.512 (12), 7.927 (18), 9.023 (27) | +13.82 percent | none that stands: the end at 27 left the symmetric sector |
+| QZ | 0.3 | 0 | radii printed in the findings, none goes to a word | none | no word |
+
+The three words that stand hold for the mirror-symmetric sector. On QA the reader moves in steps of the grid, and the second method returned the same radius; the recomputation's own line reads 3.288, 3.331, 3.355 and 3.362, a change of +0.20 percent between the two largest boxes. On QB the recomputation did not settle whether the ends on half-boxes 12 and 18 are minima. On QC the symmetric state was still there at iteration 1000 and had given way by 3000.
+
+Without the quadratic term (QZ) seven of ten states stopped at the cap of 20 000 iterations, the spacing control was not met, on half-box 6 two converged starts lay 18 percent apart in radius, and on every end the long axis turns by more than 60 degrees across links between neighboring nodes. So your sentence that the curvature term and a potential of the lengths do not hold a charge at rest stays open on OpenWave: the run gives no word for it or against it. With the quadratic term at $`L_{1}`$ = 0.03 the loop changed its radius by under 5 percent between the two largest boxes, at both values of δ, and at δ = 0.3 it was still rising; at $`L_{1}`$ = 0.3 it kept growing, more slowly than the box.
+
+### 4. Part N: a closed line without a whole turn
+
+All rows are at δ = 0.4 and $`L_{1}`$ = 0.03. The time step was set by pilot legs to t = 3, with a bar of $`2 \times 10^{-4}`$ on the change of the energy over E(0):
+
+| Leg | At Step 0.02 | At 0.01 | At 0.005 | Its Rows |
+| --- | --- | --- | --- | --- |
+| at rest | $`2.6 \times 10^{-6}`$ | $`8.1 \times 10^{-8}`$ | $`2.4 \times 10^{-9}`$ | five rows ran at 0.02, one at 0.01 |
+| OpenWave's start, $`\omega_{0} = 2`$ | 0.012 | 0.00139 | 0.000102 | one row ran at 0.005 |
+| $`\omega_{0} = 4`$ | 0.0336 | 0.00957 | 0.00145 | four rows did not run |
+| $`\omega_{0} = 8`$ | 0.238 | 0.0283 | 0.00944 | one row did not run |
+
+**At rest: no word, and a print.** In all five rows of radius 3 the reads found no line of the long axis from t = 3.25 on, and in the row of radius 4.5 from t = 5.5 on, at 1.08 and 1.22 of the radius. The plan prints these beside two times of the chain paper (pages 207 and 208 of version 5.0, 215 and 216 of version 6.0), both on another action than OpenWave's: 2 R/c for a closed half-turn line of the charge axis without a whole turn, and "about R/c" for a line about the middle or the short axis. They are printed, not compared. The rule asks that the energy stay within $`10^{-3}`$ of E(0) over the whole row. At the step of 0.02 it left that bound at t of 7 to 11, after the line had closed, with largest changes of 0.0019 to 0.0063 on the rows of radius 3 and 0.0038 on the row of radius 4.5. The one row at half the step kept $`1.1 \times 10^{-4}`$. So the rule gave no word, and the comparisons between the rows were not met for that reason alone. The printed resolution, the contracted core radius over the spacing, fell under one before every closing; by the plan it gates no word in this part. At the last read of the base row of radius 3 the box still held 1.26 of kinetic energy, of 2.745 in all, and what that state is was not read.
+
+**Driven: no word.** The row at $`\omega_{0} = 2`$, with 36.3 of energy put in, eight times the line's own, showed one line that shrank and was gone from t = 7.75 on. At five reads the reader also counted sets of 8 to 12 pierced plaquettes with radii at or under one spacing; at t = 5.5 that made three lines, none of which gave a whole number. At no read did three lines read 1, 0 and 1. A word on this row would also have needed the repeats of the row at $`\omega_{0} = 4`$, which did not run. So whether the line splits from OpenWave's start was not read in this go.
+
+For your own start no row ran, for the three reasons of Amendment 1: the file `split_line_start.c` was not in your post of 2026-12-25 nor in the deposit of version 6.0 as read that day; the start is a state of another field and action (a traceless tensor with the two short axes equal, no curvature term); and the plan had no rule for carrying it to the lengths 1, δ, 0 on OpenWave's action.
+
+### 5. What changed after the plan was posted
+
+| What | When | In Short |
+| --- | --- | --- |
+| [Amendment 1](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_65_task_details.md#amendment-1-2026-12-25-utc-written-after-the-authors-answers-and-before-any-run) | after your answers, before any run | the print beside your number in place of no comparison; the row held for your start struck; two rows of a line of the long axis at δ = 0.3 and a print, for the second run of your list of 2026-12-25. The first run of that list, the magnetic dipole of a steady clock, was not in this go: it needs a steady turning state and a reader of a magnetic field on this action, which the plan did not have |
+| [Amendment 2](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_65_task_details.md#amendment-2-2026-12-25-utc-written-after-the-code-was-read-and-before-any-control-or-run-in-part-n-the-other-input-of-cn3-the-surface-around-two-lines-a-split-over-consecutive-reads) | before any run of part N | one control's known answer was wrong in the plan (1, not 2); the surface around two lines may hold the third line, with a control added for it; a split asks an unbroken run of reads |
+| [Amendment 3](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_65_task_details.md#amendment-3-2026-12-26-utc-written-after-the-pilot-of-part-n-and-before-any-row-of-part-n-the-time-step-of-the-rows-at-rest-a-pilot-for-each-strength-of-the-drive) | after the pilot of part N, with its numbers known | the plan tied every row to the strongest drive, whose leg passed at no step, so no row of part N would have run; each family of rows took a leg of its own. It is not blind, and every outcome of part N is stated as given under it |
+| [the sector of part Q](https://github.com/openwave-labs/openwave/blob/main/openwave/xperiments/m5_liquid_crystal/research/tasks/m5_78_q_findings.md#4-the-sector-of-every-end-read-after-the-run) | after the run, with the words known | the plan stated every ladder in the mirror-symmetric sector and the script made no read of it; the recomputation found five ends with the quadratic term outside it, and nine of the ten ends without it. The script's rule returned SATURATES on QC and NEITHER on QD. The plan has no clause that withholds a word for the sector, so it is our ruling that the two do not stand |
+
+### 6. What the rule lacked where it gave no word
+
+| Where | What The Rule Lacked |
+| --- | --- |
+| part T, the leaning starts without the quadratic term | a state without a break at the cap |
+| part N, the rows at rest | the energy within $`10^{-3}`$ of E(0) over the whole row; it held at the step of 0.01 on the one row that ran there, and the other rows were not run at that step |
+| part N, the split | a driven row with its three repeats, each at a step that keeps the pilot's bar |
+| part Q, QC and QD | ends in the symmetric sector on the boxes that the word reads |
+| part Q, without the quadratic term | converged ends from both starts with radii within 5 percent of each other, and the spacing control |
+
+This text was drafted by an AI agent; the scripts were written and the checks made by AI agents, as the records name them.
