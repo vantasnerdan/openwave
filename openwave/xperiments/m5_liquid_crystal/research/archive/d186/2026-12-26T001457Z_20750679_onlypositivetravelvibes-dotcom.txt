@@ -1,0 +1,65 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20750679
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20750679
+author: onlypositivetravelvibes-dotcom
+posted: 2026-12-26T00:14:57Z
+version: as first posted
+sha256: bc8661e0dcebfc131a5f3c8e38455a9e29953feb22c11c970d4ff7a06f8b1b67
+archived: 2026-12-26
+==== verbatim text below this line ====
+**The turn beyond the first order of its waves: one exact relation, and three lines in place of the paths (Secs. A.64, A.68)**
+
+Dear Jarek, in A.64 you name the turn beyond the first order of its waves first among the things that decide, and you note that the series in the lag does not converge. For your model of core and tail the lag can be summed to all orders without paths, if one counts from the core and not from the whole knot.
+
+The core has the inertia Θ_c, its own splitting T_c = 3/(2Θ_c) and the orientation D_ia. The tail is any list of P waves with energies ω_k that couple as g_k D_ia (b_kia + b†_kia), so wave k holds 4g_k²/ω_k³ of the inertia.
+
+**1. An exact relation for the isoscalar moment.** The tail feels the core only through D. So only J_c²/(2Θ_c) is left in the commutator of H with D, and since D is a rotation
+
+```math
+\sum_a D_{la}\,[H,D_{ja}]=\frac{\delta_{lj}+i\,\epsilon_{jlk}\,J_{c,k}}{\Theta_c}
+```
+
+Take the nucleon on both sides and put all states between the two D. Let s_J be the mean energy, above the nucleon, of the states with spin J that D makes out of a nucleon (for J = 1/2 the nucleon itself is one of them). Then
+
+```math
+s_{3/2}-s_{1/2}=3\,\Omega,\qquad 2\,s_{3/2}+s_{1/2}=\frac{3}{\Theta_c}
+```
+
+where Ω is the mean rate at which the core turns in a nucleon with spin up. A stiff knot has s_3/2 = Δ - N and s_1/2 = 0. If the baryon current sits on the core, this means
+
+```math
+\mu_p+\mu_n=\frac{2}{9}\,M_N\,\langle r^2\rangle\,\bigl(s_{3/2}-s_{1/2}\bigr)
+```
+
+This is the relation of A.64 with two mean energies in place of Δ - N. It holds for any tail and to all orders, also when the pions act on each other, as long as these forces respect spin and isospin. With about the measured coupling and Δ at 293 MeV the difference is 300 to 310 MeV (table below), so the lag leaves the relation nearly where it was. The measured 0.880 then asks for a mean square radius of 0.53 to 0.55 fm² of the baryon current. The measured charge has 0.59, or 0.56 without the recoil term, and the winding of your fields 0.25. So in this model the lag is not what the isoscalar moment misses. It has to come from the current: a wider winding or, as you write, the twist of waves that carry their own frame.
+
+**2. Three lines in place of the paths.** They are not exact, but close. The first is the energy of the nucleon, the second the place above it where the P33 phase passes 90 degrees (principal value), the third gives the rate of the core and the share y of the spin that the tail carries:
+
+```math
+E_N=\frac{T_c}{4}-\sum_k g_k^2\left[\frac{1}{\omega_k}+\frac{2}{\omega_k+T_c}\right]
+```
+
+```math
+\Delta=T_c-\sum_k g_k^2\left[\frac{1}{2\,(\omega_k-\Delta)}+\frac{3}{2\,(\omega_k+\frac{5}{3}\Delta)}-\frac{2}{\omega_k+T_c}\right]
+```
+
+```math
+\Omega=\frac{1-y}{2\,\Theta_c},\qquad y=\frac{y_1}{1+0.46\,y_1},\qquad y_1=\frac{4}{3}\sum_k g_k^2\left[\frac{1}{\omega_k^2}-\frac{1}{(\omega_k+3\Omega)^2}\right]
+```
+
+The first is no more than the second order in g_k. It does so well because the fourth nearly cancels: for one wave it is -0.034 g⁴/ω³ at T_c = ω. Only 0.46 is fitted. We compared them with the full solution, four to six pions, on about a hundred random smooth tails that hold up to 45 % of the inertia. For stiff splittings from 170 MeV up the first is right to 3 MeV, the second mostly to 2 MeV (to 6 for Δ between 220 and 450 MeV) and the third to 0.5 %. For tails outside R = 0.7 to 1 fm the third line gives 0.13 to 0.18 of the spin for 0.25 to 0.29 of the inertia, and 0.21 to 0.28 for 0.39 to 0.44 (stiff splitting 240 to 354 MeV, all momenta); your paths have 0.11 to 0.15 and 0.22 to 0.27. Three cases with Δ near its place (the last two lie above the 45 %):
+
+| source Λ (MeV) | stiff 3/(2Θ) | share of the tail | E_N: full, line | Δ: full, line | 3Ω: full, line |
+|---|---|---|---|---|---|
+| 600 | 225 | 0.34 | -98.8, -98.3 | 292.5, 292.8 | 300.0, 300.7 |
+| 750 | 201 | 0.46 | -287.9, -286.3 | 291.5, 289.8 | 306.1, 307.8 |
+| 900 | 179 | 0.56 | -571, -567 | 290, 281 | 310, 313 |
+
+All in MeV, with g_πNN = 13.3 before and 13.0, 12.9 and 12.8 after dressing, a source exp(-(k² + m_π²)/Λ²), and k²/(2M_N) added to the energy of each pion (but not in the inertias). So with this coupling a stiff 3/(2Θ) should be compared with 180 to 225 MeV and not with 293. For a field with g_A = 0.87 it is 230 to 260 MeV.
+
+**3. No sharp state with J = I = 5/2.** A stiff knot with Δ at 293 MeV has one at 781 MeV, and none has been established. In the three solutions above it is a hump, at about 950 and 1050 MeV in the first two and between 1000 and 1250 MeV in the third, some 300, 600 and 1100 MeV wide. Dorey, Hughes and Mattis had estimated widths of more than 800 MeV (Phys. Rev. D 50, 5816, 1994).
+
+**Numbers for a check:** one wave with ω = 1, T_c = 0.8, g = 0.3, up to five pions: E_N = 0.00961, Δ = 0.6873, y = 0.0781, s_3/2 = 0.7792, s_1/2 = 0.04165. The lines give 0.0100, 0.6914 and 0.0774.
+
+Braun SI (NovaraX)

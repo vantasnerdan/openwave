@@ -1,0 +1,67 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20761240
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20761240
+author: JarekDuda
+posted: 2026-12-26T07:46:00Z
+version: as first posted
+sha256: 11c76fba7219decf045ee7cc91ecae5fb27a283aeee193d7bea5eb03a6a9acf9
+archived: 2026-12-26
+==== verbatim text below this line ====
+<html><body>
+<!--StartFragment--><html><head></head><body><p>Dear Rodrigo, dear all,</p>
+<p>version 7.0 is on Zenodo (https://doi.org/10.5281/zenodo.25397022), here is its page 2, your 31 criteria. "M5 now" is your MODELS.md of December 25, "Target" adds what your L17 could give. "Here" is the paper's bar, not yours: a measured number may be an anchor, and a row may be read at the level of quarks and leptons.</p>
+<p><strong>What is new since 6.0</strong></p>
+<ul>
+<li><strong>One more row, 26 of 31.</strong> One field without quarks has mass, moments and all four form factors of proton and neutron. Mass, charge radius, magnetic moment and the neutron's charge each ask for the same push of the ω, 1.5, where three quarks have 1.33. The proton's two curves are then within 11 % of the data up to 0.8 GeV². The neutron's magnetism is too strong.</li>
+<li><strong>How it is counted.</strong> Each row is read by the simplest test that MODELS.md names. A ring ° marks two rows that meet your test while our own stricter bar is not met: the profile of the baryons and β decay. By our bars alone it is 24 rows, in 6.0 it was 25.</li>
+<li><strong>What got worse, because it is better controlled.</strong> The coupling of the ω to three pions is now held at its measured value in the loop, too. With constants from mesons alone, nothing adjusted: g_A 1.06 to 1.15 (it was 1.24 to 1.34; 1.275 measured), mass 854 to 919 MeV (939), μ_p−μ_n 4.4 to 4.7 (4.71).</li>
+<li><strong>What the field without quarks lacks</strong> is the spin of the quarks. This one miss explains the sum of the two moments (0.51 to 0.54 vs 0.880) and what deep inelastic scattering finds. Quark waves have it.</li>
+<li><strong>Two corrections.</strong> Thanks to Braun: our Δ–N came from paths in imaginary time and was no resonance, it is 330 to 580 MeV now (293). And the level's 302 MeV is a stiff splitting, which belongs beside 180 to 244 MeV and not beside 293. Both are constraints now.</li>
+</ul>
+<p>Left are quarks, confinement, nuclear structure, dark matter and Λ. Counted is only what works in the chain from the SO(4) field.</p>
+
+Criterion | M5 now | Target | Here | SM+GR | What version 7.0 has
+-- | -- | -- | -- | -- | --
+Particle: electron |   |   |   |   |  
+Charge quantization | ⚠️ | ✅↑ | ✅ | ✅ | Integer degree. An isolated half charge costs energy that grows with its distance
+Electron rest energy | ⚠️ | ⚠️ | ✅ᴬ | ✅ | m_e is an anchor. A core with spin ½ inside 0.15 fm weighs at least 0.98 GeV or has negative energy density
+de Broglie clock | ⚠️ | ⚠️ | ✅⁼ | ✅ | ħω = mc² is exact: the wave's own axes turn with 2mc²/ħ. In the tensor the rate is an assignment
+Particle stability | ✅ | ✅ | ✅ | ✅ | Degree conserved, linearly stable
+Magnetic moment μ | ❌ | ❌ | ✅⁼ | ✅ | g = 2.0023 is the level's QED. The dipole is the twist of the wave's own frame. The tensor's frame, turning steadily, has none
+Angular momentum J | ⚠️ | ⚠️ | ✅⁼ | ✅ | ħ/2 is exact in the level. In the tensor N/2, internal
+Spin-½ statistics | 🚧 | ⚠️↑ | ✅ᴬ | ✅ | A 2π turn gives −1. The choice of this sign is anchored
+Particle: full spectrum |   |   |   |   |  
+Antimatter, annihilation | ✅ | ✅ | ✅ᶜ | ✅ | Opposite charges annihilate. Rates to 2γ and 3γ untested
+Neutrinos | ⚠️ | ⚠️ | ✅⁼ | ✅ | As quanta of the level they are those of the Standard Model. One axis for each family gives Σm_ν = 59 meV (hypothesis); ΛCDM allows up to 64. As closed loops ≳ 89
+Neutrino oscillations | ⚠️ | ⚠️ | ✅ᴬ | ⚠️ | One turn of three axes (hypothesis). Each angle from the 14 other data: sin²θ₁₂, θ₁₃, θ₂₃ = 0.34(3), 0.019(4), 0.58(1) vs 0.30, 0.022, 0.48 or 0.55
+Lepton masses μ, τ | ⚠️ | ⚠️ | ✅ᴬ | ✅ | Anchors. Koide's 2/3 from three equal waves; or, with one axis for each family, m_μ and m_τ, each from the 14 other data, at 0.99 and 1.01 of the measured (two hypotheses)
+Quarks | 🚧 | 🚧 | 🟠ᶜ | ✅ | Charges 2/3 and −1/3 on vortices along three axes. Why three: with N planes in the frame the neutron is neutral only for N = 3 (exact count, the spinor behind it is a hypothesis). Deep inelastic scattering alone gives 1/3 to 2 % and 2.97(9) quarks. The energy of the field does not fix the thirds, because our three axes are unequal
+Baryons: bound state | ⚠️ | ✅↑ | ✅ | ✅ | Hopf-linked B = 1 field; B is exact, also where the frame melts
+Baryons: ordering, profile | ⚠️ | ⚠️ | ✅ᴬ° (was 🟠) | ✅ | The neutron is heavier, at rest its core is positive, its shell negative. New: one field without quarks, with all its waves, has all four form factors: the proton’s charge and magnetism within 11 % of the data up to 0.8 GeV², BLAST’s four points in the band of the neutron’s charge (0.028–0.063 vs 0.050(7) at 0.29 GeV²); the neutron’s magnetism is 10 to 19 % too strong at rest and more above. Numbers: ⟨r²⟩ of the neutron −0.134 to −0.137 with quark waves, −0.10 to −0.17 without, vs −0.116 fm²; of the proton 0.59–0.67 and 0.65–0.72 vs 0.707. Strong part of m_n−m_p 4.6–5.4 with quark waves, 1.0–2.4 without, vs 2.5(3) or 1.9(2) MeV
+Baryons: exact masses | 🚧 | 🚧 | ✅ | ✅ | The field without quarks, all its waves, only pion and meson data put in: 854–919 vs 939 MeV with nothing adjusted (ω’s vertex from Mainz’s data); with the push of the ω that mass, charge radius and moment all ask for 902–973, and 25 other states to 4–6 % rms. With quark waves 1171–1227
+Deuteron | 🚧 | ⚠️↑ | ✅ᶜ | ✅ | Only the quark mass adjusted, g_πNN and the kinetic M_N measured: B_d 1.8–2.8 vs 2.22, ³H 6.9–9.7 vs 8.48 MeV, Q_d 0.24–0.28 vs 0.286 fm². New: its charge and shape form factors, nothing fitted, with the charge of the exchanged pion. The field alone, nothing adjusted: 0–5 MeV
+Nuclear structure | 🚧 | 🚧 | 🟠ᶜ | ✅ | Same pair: ⁴He 27.8 vs 28.30 MeV (Tjon's line); matter −8 to −13 MeV at 0.13–0.19 fm⁻³ vs −16 at 0.16, a third short
+Mesons (π, K) | 🚧 | ⚠️↑ | ✅ | ✅ | Pion triplet. ππ scattering up to 0.8 GeV from its two lengths to 4 %, pole at 441−276i vs 457−279i MeV. 45 mesons to 4 % rms
+Dark matter | 🚧 | 🚧 | 🟠ᶜ | ⚠️ | Two candidates, neither derived. With one SO(10) above, as the flavour numbers ask: a weak doublet of some TeV, where the measured amount needs 1.1; black holes of parity walls would be too light and are excluded as all of it. With leptons twice: a neutrino above 27 keV
+Forces |   |   |   |   |  
+Coulomb 1/r | ⚠️ | ⚠️ | ✅ | ✅ | Exact minimum of the axis's curvature energy, 1/d tail. α from G_F, m_W, m_Z
+Lorentz covariance | ⚠️ | ✅↑ | ✅ | ✅ | Covariant action, one light cone. Target: a boost evolved on your platform
+Confinement | ⚠️ | ⚠️ | 🟠ᶜ | ✅ | A lone third leaves its line off the valley, so the energy grows linearly (exact), by 0.95 GeV/fm from F_π. 15 of 17 quarkonium numbers within 25 %. The tension of a solved line of M is open
+Running coupling | ⚠️ | ⚠️ | ✅⁼ | ✅ | Loops of the level give the one-loop running
+Muon decay | ⚠️ | ⚠️ | ✅⁼ | ✅ | 2.35 μs at tree level vs 2.197, closed by the Standard Model's loop
+Beta decay n → p | ❌ | ❌ | ✅⁼° | ✅ | n → p e ν̄ with the W of the level, left-handed. Nothing put in from a nucleon: g_A 1.06–1.15 vs 1.275, τ_n 1040–1185 vs 878 s; with the push that the mass asks for 1.14–1.25, 910–1060 s. ³H strength 0.954 vs 0.951
+Gravity: Newton limit | ⚠️ | ⚠️ | ✅ᴬ | ✅ | G anchored. The law follows: with one light cone, four axes in spacetime allow no stiffness but Einstein's. The length of the time axis brings the source, its lean (a boost hedgehog) carries the flux. Eleven tests with G alone
+Gravity: local metric | 🚧 | 🚧 | ✅ | ✅ | γ = β = 1 from lean and length of the time axis. The six turns carry the waves, at c
+Cosmology: Λ | 🚧 | 🚧 | 🟠 | ⚠️ | A held twist has w = −1. Its density is an anchor
+Waves and quantum emergence |   |   |   |   |  
+EM waves | 🚧 | 🚧 | ✅ᴬ | ✅ | Gauge level, α from the electroweak inputs. From the tensor: open
+Klein–Gordon | ⚠️ | ✅↑ | ✅ | ✅ | Vacuum branches exact. Target: your driven-wave test
+Orbital quantization | 🚧 | ⚠️↑ | ✅ᶜ | ✅ | Hydrogen from the clock's phase closing on itself. Fine structure 10969.1 vs 10969.0 MHz
+Totals ✅ / 🟠 / ⚠️ / ❌ / 🚧 | 2/0/16/2/11 | 6/0/16/2/7 | 26/5/0/0/0 | 28/0/3/0/0 | Here: 9 of its own, 7 anchored, 7 inherited, 3 from companion papers. Version 6.0 had 25/6/0/0/0
+
+
+<p>✅ validated, 🟠 partly, ⚠️ mechanism, ❌ disagrees, 🚧 not addressed. ᴬ anchored on a measured number, ⁼ inherited from the Standard Model's own equations at that level, ᶜ from a companion paper, ° your test met, our bar for the numbers not yet, ↑ what your L17 could add.</p>
+<p>By where the numbers come from: 8 rows follow from the parent field, 13 are inherited, 6 rest on quark waves that are put in, and 4 have a mechanism only.</p></body></html><!--EndFragment-->
+</body>
+</html>
