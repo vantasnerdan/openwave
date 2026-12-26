@@ -12,9 +12,9 @@ Verifies on the exact frozen 1601-sample Hann-windowed pipeline
        - y-sector q=+-1 (P_ell^1, ell=1..8, phase on E_y): pion + vec_y n=1..5  (48 ch)
        - transv. q=0   (P_ell^1, ell=1..8, TE on E_phi, TM on F_{r,theta}): n=1..5 (80 ch)
        - transv. q=+-1 (4-vec orthonormal VSH e^{TE1,2}_ell on E, e^{TM1,2}_ell on F,
-                        ell=1..8, testing BOTH rho^- and rho^+ exact Proca waves): n=1..5 (160 ch)
+                        ell=1..8; the same radial TE and TM pulses as q=0): n=1..5 (80 ch)
      Every retained channel achieves verified_pos_share >= 0.60 outgoing and 0 counted bins inward.
-  3. Principal-branch wrong-mass pulses (M'=0 in pion/vec_n1; M'=sqrt(1.30)*M_n in vec_n2..n5
+  3. Principal-branch wrong-mass pulses (M'=0 in pion; M'=sqrt(1.45)*M_n in vec_n1..n5
      where Phi_ell(k'(k_min)) < pi and |M_n^2 - M'^2|/omega^2 > 0.15) have 0 counted bins.
   4. Full 2D+y R1 (168x336x24, R=31.5) quintic-taper shell-band Parseval closure (check (i)
      and non-tautological orthogonal-complement check (ii) on the identical taper band,
