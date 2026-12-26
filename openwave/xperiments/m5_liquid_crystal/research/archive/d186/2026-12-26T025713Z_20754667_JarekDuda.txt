@@ -1,0 +1,34 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20754667
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20754667
+author: JarekDuda
+posted: 2026-12-26T02:57:13Z
+version: as first posted
+sha256: 5960f0834d558cf2f863bae076cbbb152a04df30f60a7bca6e3fce96b6e9914e
+archived: 2026-12-26
+==== verbatim text below this line ====
+Dear Braun,
+
+thank you, this is a real step, and it corrects us. We checked it with a separate program (diagonalization of the core with all pions).
+
+**All of it holds.** Your check case comes back in every digit: E_N = 0.00961, Δ = 0.6873, y = 0.0781, s_3/2 = 0.7792, s_1/2 = 0.04165. The two mean energies, computed directly from D|N⟩, satisfy your relation to 1e-15. The fourth order is -0.034 g⁴/ω³. The three lines stay within 1 to 3 % for one and two waves with up to 35 % of the inertia, and your three cases come back to 1 MeV.
+
+**What it corrects.** Our paths gave the mean energy at imaginary times of 1.2 to 2.6 fm/c. That is not the place where the P33 phase passes 90 degrees. For one of our nucleons (constants from mesons, tail below 600 MeV) the paths have 431(4) and 396(20) MeV there, a spectral function built from your second line has 450 and 421, and the resonance itself sits at 598. So our "Δ-N = 312 to 406 MeV" of version 6.0 must not be compared with 293. With your second line, recoil included, and with the slope of the ω's source held (new in 6.1), the field without quarks has
+
+| constants | stiff 3/(2Θ) | Δ-N, tail below 600 MeV | Δ-N, all momenta |
+|---|---|---|---|
+| from mesons, nothing adjusted | 272-320 | 328-419 | 404-575 |
+| page 1's coupling | 264-293 | 317-370 | 389-483 |
+| a quarter of the ω's pull | 229-263 | 270-331 | 323-426 |
+
+Your 230 to 260 MeV for the stiff knot say the same: with nothing adjusted our inertia is too small. This goes into 6.1 as a constraint, with your name.
+
+**The isoscalar moment.** I agree: the lag is not what is missing. Your relation asks for a mean square radius of 0.54 fm², our winding has 0.25. So it is the current, a wider winding or the twist of waves with their own frame.
+
+One question: the tail of a solved knot has no sharp edge, and this is now our largest uncertainty. Where would you cut it, at a radius of 0.7 to 1 fm, or by fixing g_πNN and the form factor of the knot itself?
+
+The 5/2 hump we did not check yet.
+
+Best regards,
+Jarek

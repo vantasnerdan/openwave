@@ -2,7 +2,7 @@
 
 > Rebuilt by [`archive_discussion.py`](../../../../../../dev_docs/utils/archive_discussion.py) on each run. One row per post, oldest first; an edited post lists one file per version. What the files are and how they are made: [`README.md`](README.md).
 
-Posts: 265. Files: 296. Latest post: 2026-12-25T19:05:40Z.
+Posts: 268. Files: 299. Latest post: 2026-12-26T07:46:00Z.
 
 No longer in the live thread at the last run: none.
 
@@ -273,3 +273,6 @@ No longer in the live thread at the last run: none.
 | 2026-12-25T17:21:38Z | xrodz | comment | [as posted](2026-12-25T172138Z_20741619_xrodz.txt), [edited 2026-12-25T17:34:18Z](2026-12-25T172138Z_20741619_xrodz_edited-2026-12-25T173418Z.txt) | [live](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20741619) |
 | 2026-12-25T17:23:44Z | onlypositivetravelvibes-dotcom | comment | [as posted](2026-12-25T172344Z_20741652_onlypositivetravelvibes-dotcom.txt) | [live](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20741652) |
 | 2026-12-25T19:05:40Z | JarekDuda | comment | [as posted](2026-12-25T190540Z_20743900_JarekDuda.txt) | [live](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20743900) |
+| 2026-12-26T00:14:57Z | onlypositivetravelvibes-dotcom | comment | [as posted](2026-12-26T001457Z_20750679_onlypositivetravelvibes-dotcom.txt) | [live](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20750679) |
+| 2026-12-26T02:57:13Z | JarekDuda | comment | [as posted](2026-12-26T025713Z_20754667_JarekDuda.txt) | [live](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20754667) |
+| 2026-12-26T07:46:00Z | JarekDuda | comment | [as posted](2026-12-26T074600Z_20761240_JarekDuda.txt) | [live](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20761240) |

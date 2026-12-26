@@ -2,7 +2,7 @@
 
 > Opened 2026-12-01 when [M5.63](m5_63_task_details.md) was closed at its static stage: the crossing that M5.63 planned as its stage X continues here, under the author's answers of 2026-12-01 on discussion #186 ([discussioncomment-20044536](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20044536), 05:35 UTC, and [discussioncomment-20057093](https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20057093), 15:23 UTC). Roadmap row: [`m5_roadmap.md`](../m5_roadmap.md). Thread record: [`m5_32_convo.md`](m5_32_convo.md). The runs it follows: part E of [M5.62](m5_62_task_details.md) and the static rows of M5.63.
 
-**Status: parts T and N planned on 2026-12-25 ([the plan](#task-planning-2026-12-25-parts-t-and-n-one-go-with-the-second-part-of-m578)), joined from the author's ask of 2026-12-24; the crossing is a stub.** No plan was written when this document was opened; nothing runs before a plan, its audit and the user's go. The draft of the crossing inside M5.63 (its stage X, sections X.1 to X.15) was never frozen and never ran; it is superseded by the plan this task will write, and stays in that document as written.
+**Status: parts T and N ran on 2026-12-25 and 2026-12-26 (UTC) in one go, on [the plan](#task-planning-2026-12-25-parts-t-and-n-one-go-with-the-second-part-of-m578) of 2026-12-25 with its Amendments 1, 2 and 3 ([findings](m5_65_findings.md); the review is the last section of this page); they were joined from the author's ask of 2026-12-24; the crossing is a stub.** No plan was written when this document was opened; nothing runs before a plan, its audit and the user's go. The draft of the crossing inside M5.63 (its stage X, sections X.1 to X.15) was never frozen and never ran; it is superseded by the plan this task will write, and stays in that document as written.
 
 ## The ask
 
@@ -385,3 +385,151 @@ The two added rows and the rerun of CT6 are three runs, of 81, 97 and 81 nodes p
 ### A5. What stands
 
 Every section of the plan above stands as written, with its words, its controls and its end rules, apart from the one sentence of P4 and the first default of P10 (A1), the row NA (A2), and the count and the cut order of P9 (A4). Of the three defaults of P10: the third is the author's answer; the second is accepted by the author as a second start beside their own; the first is replaced by the print of A1. The lists of P11 stand, with one consumer added: the author's relation of pages 183 and 184 of version 6.0, for the print of A3. No cell of [`MODELS.md`](../../../../../MODELS.md) moves from this go.
+
+## Amendment 2 (2026-12-25 UTC), written after the code was read and before any control or run: in part N, the other input of CN3, the surface around two lines, a split over consecutive reads
+
+**What prompted it.** The scripts of the three parts were written by AI agents, and each script was read against this plan by a second AI agent in a fresh context, before anything of the go ran. In part N three clauses of P7 and P8 could not be carried out as written, or left open a choice that decides whether a word can be given. A first draft of this amendment was read by a third AI agent, which tried to refute it, and a fourth checked its quotations and numbers; their findings are folded into the text. The plan and Amendment 1 are not edited: each item names the clause, what it read and what it reads. No control had run at its own input, and no pilot and no row had run. No row, bar, grid, cap or start changes; one control, CN3b, is added. Parts T and Q are not changed; B4 lists the readings the scripts took where the plan left a sentence open.
+
+### B1. The other input of CN3
+
+P8 gives, as the input on which CN3 returns the other answer, "two point sources of the same sign (`pair_field` of M5.46): 2 around both". The number is wrong. Far from two sources of one sign the unit field is that of one source, and between the two it has a zero of index −1, so a surface around both reads 1. The record of [M5.46](m5_46_task_details.md) states it for its control K4: "two sources of the same sign: 1 around both (a zero of index −1 sits between them)".
+
+| Clause | It Read | It Reads |
+| --- | --- | --- |
+| CN3, the input on which it returns the other answer | "2 around both" | 1 around both, as the record of M5.46 gives it |
+
+The column "Met When" of CN3 is unchanged.
+
+### B2. The surface around the two lines that read 1
+
+P7 reads the sense of two lines by "the same read on a box around both: 0 for opposite senses", and the word SPLITS asks "0 on a surface around the two that read 1". The read of one line takes "the smallest box that stays 1.5 away from every plaquette of the line and of every other line". Carried over to two lines, the sentence does not say whether the box may hold a third line. If it may not, the word cannot be given whenever the line without a whole turn lies between the two others, or inside the smallest box that holds them. That is the geometry from which the author's run builds its start: "Three lines with −1, 0 and +1 whole turns lie in one plane, the outer ones of radius 8 at ±23, the middle one of radius 6.5".
+
+| Clause | It Read | It Reads |
+| --- | --- | --- |
+| P7, the sense of two lines | "the same read on a box around both" | the smallest box that holds both lines and whose surface stays 1.5 away from every plaquette of every line, enlarged by the rule of P7 until it is liftable. The box may hold other lines, and the read states which |
+| P7, SPLITS | "0 on a surface around the two that read 1" | 0 on that box. Where the box also holds the third line, the read stands only when the box holds no set of fewer than 8 pierced plaquettes; the count of such sets in the box is printed |
+
+The reason the read stands: on a liftable surface the whole number is the sum of the whole numbers of what the surface holds, taken with one orientation of the long axis between them, and in the rule of SPLITS each of the three lines has a liftable surface of its own, on which the third reads 0. The sum also counts what the line reader does not list: a set of fewer than 8 pierced plaquettes, which the proviso excludes where the box holds the third line and which is otherwise counted and printed, and a point defect of the long axis, which the readers of P7 do not read, in this box as in every box of P7.
+
+CN3 gains a second manufactured field, CN3b, on the grid of CN3. The fields of CN3 and CN3b are built in one way: the angle of the rings with a whole turn is that of `ring_field` of M5.46, a ring of the opposite sense entering with the opposite sign; the angle of the ring without one is a quarter of the solid angle of P6, added to it in the meridian plane of the common axis; the three lengths are those of P6 at the distance to the nearest circle. The word SPLITS needs CN3b besides the controls that P8 names for it; the word NO SPLIT does not need CN3b.
+
+| Control | Input | Met When | An Input On Which It Returns The Other Answer |
+| --- | --- | --- | --- |
+| CN3b, a third line inside the box | the field of CN3 with the ring without a whole turn, of radius 2, centered 4.5 from the axis of the two others along x, at the height midway between them, so that the box of this section around the two holds it | three lines; 1, 1 and 0 on the surfaces around each; 0 on the box around the two that read 1, which holds the third | one ring with a whole turn, of radius 3, on that axis at the middle height (the ring opened from a hedgehog, by the formula of `ring_field` of M5.46), and the ring without one, of radius 2, centered 9 from the axis along x: 1 on the box around both. That input has no third line: it shows that a box that holds a line without a whole turn can return a number other than 0 |
+
+Both inputs of CN3b were probed when this amendment was written, with the two readers of the run: 1, 1 and 0 around the three lines and 0 on the box that holds all three; 1 on the box around both lines of the other input ([`m5_65_probe_rings_b.py`](../scripts/m5_65_probe_rings_b.py); [output](../data/m5_65_plan_probes.txt)). The probe is not the control: its spacing is 0.5, its fields have no core, its boxes were placed by hand and not by the rule of the smallest box, the formula of `ring_field` is written out in it, and it turns the ring without a whole turn about one fixed direction where the control adds its angle in the meridian plane. The agent that read this amendment recomputed both inputs with the control's construction, without a core, at spacings 0.5 and 0.3 and with the rule of the smallest box, and read the same numbers (not stored).
+
+### B3. A split over consecutive reads
+
+P7 asks the conditions of SPLITS "at reads spanning at least one unit of time". It does not say whether every read in the span has to meet them.
+
+| Clause | It Read | It Reads |
+| --- | --- | --- |
+| P7, SPLITS | "at reads spanning at least one unit of time" | at an unbroken run of consecutive reads, one every 0.25, the first and the last at least one unit of time apart, each of which meets the three conditions |
+
+This is the stricter of the two readings. A row in which the conditions are met at some reads but in no unbroken run of that length is reported as found, with no word; the longest unbroken run and the times of every read that met the conditions are printed beside it.
+
+### B4. What stands, and what the scripts settle with no clause changed
+
+Every section of the plan and of Amendment 1 stands as written, apart from the three clauses above and the control CN3b added to P8. The scripts took the readings below where a sentence left a choice open; none changes a bar, a grid, a cap, a start or the rule of a word, and each is recorded before any row ran. The readings of part Q are on the page of [M5.78](m5_78_task_details.md#readings-recorded-before-the-run-2026-12-25-utc).
+
+| Part | Sentence | Reading |
+| --- | --- | --- |
+| T | P4, "the energy per length" in the words without the quadratic term | the read of P3, over the middle half, for the plateau and for the cap; the numbers of the whole box are printed beside every word. The fall of 10 percent of the plan-time probe was read on the whole box, so the sentence of P4 that the upright start "already met the second word" holds for the whole box only, and its outcome on this read is not known |
+| T | P4, "the smallest gate among its first 1000 iterations, logged every 100" | the logged records at iterations 100 to 1000 only |
+| T | P2, "CONVERGED by the rule of M5.63" | the flag RESTART MOVED of M5.63 withholds the read of a row of class I, as A3 states it for the rows K30-12 |
+| T | P2, "The rows Z are read at their cap" | a row that ends before its cap is read at its last state |
+| T | P2, the core blend | multiplied by 0.4/δ in the scaled rows only; 0.6 in the rows of the fixed box |
+| T | P2, "adds the reader's window for δ = 0.2 and 0.1" | the entry of δ = 0.4, 2.5 to 9.0, multiplied by 0.4/δ. The window sets the flag of a piece only and enters no read and no word |
+| T | P4, "at both spacings a leaning start" | at least one leaning start at each spacing, not necessarily at the same angle: the literal reading and the wider of two, since asking one angle at both spacings would give the word less easily. The starts that met it are named beside the word |
+| T | P5, "a control not met gives no word from what it guards" | the words on T40-12 need CT1, CT2 and CT3; the words on Z40-12 need CT2 and CT3; CT4 guards the rows at δ = 0.2 and 0.1; CT6 the rows K30-12 |
+| T, N | the last column of P5, P8 and A3 | where that column names an input, a control is met only when the input returned the other answer |
+| T | CT2 and CT6, "$`L_{1}`$ set to 0.3" | a second descent in each control, about $`1.1 \times 10^{10}`$ node-evaluations at the cap that P9 and A4 did not count; part T is then about $`2.2 \times 10^{11}`$ at its caps |
+| N | CN5 to CN7, "the same word" as the row | a row without a word gives its comparison as not met. The words at rest are stated for NR-30 and NR-45 together; for a comparison the same rules are read on the single row and on its repeat. A row that ends without a word then withholds the words that stand on its repeats: those of ND-2 and ND-8 if it is ND-4, the words at rest if it is NR-30. The rows are printed as found |
+| N | CN2 names no box, step or place of its read | half-width 12, spacing 0.3, the time step of the pilot, so CN2 runs after the pilot; T per length over the line's energy per length at t = 0, on the whole box and on its middle half: both under 2 percent on the seed, both above on the other input |
+| N | CN3 gives the radii of its three rings, 3, 3 and 2, and no grid or places | half-width 15, spacing 0.3, the two rings of radius 3 at heights ±5 on one axis, the ring of radius 2 centered 9 from that axis along x at the middle height; built as B2 states |
+| N | P6, "the azimuthal mean of its end" | in the plane x = 0 over 72 directions, to a distance of 12; beyond it the departure from the vacuum, at most $`3.3 \times 10^{-4}`$ there, falls with the square of the distance |
+| N | P6, "reads every 0.25", at a time step that does not divide it | read on the cubic interpolant of the field and its rate between two steps, as in part E of [M5.62](m5_62_task_details.md) |
+| N | P7, STAYS, and the condition on the energy | STAYS is read on either row, as P7 states; the condition on the energy is asked of both |
+| N | P7, $`r_{c}`$ of the printed resolution | 0.4926, the stored line at rest at spacing 0.3, used for the rows of both spacings (the stored line at spacing 0.25 reads 0.4912) |
+
+## Amendment 3 (2026-12-26 UTC), written after the pilot of part N and before any row of part N: the time step of the rows at rest, a pilot for each strength of the drive
+
+**What prompted it.** The pilot of P6 ran both of its legs to t = 3 at the three steps. The energy of the leg at rest stayed under the bar at every step; the energy of the driven leg stayed under it at none. By the rule of P6, "if none does, no row of part N runs", and none ran.
+
+| Leg | E(0) | Kinetic Part Of E(0) | Largest Change Of E Over E(0) At Step 0.02 | At 0.01 | At 0.005 | The Bar |
+| --- | --- | --- | --- | --- | --- | --- |
+| NR-30, at rest (radius 3, half-width 12) | 2.7544 | 0 | $`2.6 \times 10^{-6}`$ | $`8.1 \times 10^{-8}`$ | $`2.4 \times 10^{-9}`$ | $`2 \times 10^{-4}`$ |
+| ND-8, the default start at $`\omega_{0} = 8`$ (radius 4.5, half-width 15) | 585.37 | 580.83 | 0.24 | 0.028 | 0.0094 | $`2 \times 10^{-4}`$ |
+
+Between two steps the change of the leg at rest fell by factors of 32.5 and 34.4; that of the driven leg fell by 8.4 and 3.0, and at the smallest step it stood 47 times above the bar. The driven leg does not yet fall at the scheme's rate at these steps; the numbers do not say why. The start at $`\omega_{0} = 8`$ carries in its motion about 130 times the energy of its own line at rest, 4.55.
+
+The rule of P6 tied every row to the strongest of the three drives, so the rows at rest fell with it. **This amendment is written with the numbers above known. It is not blind to them. It lifts, for the rows named below, a stop rule that had fired: without it part N ends with no rows. Any word that part N gives is stated as given under an amendment written after the pilot.** It changes which rows run and at which step, and adds two legs; the cut of ND-8 in the cut order of P9 is void, since that row does not run. It changes no bar, no step of the list, no length of a leg, no read, no word and no control.
+
+| Clause | It Read | It Reads |
+| --- | --- | --- |
+| P6, the time step | "NR-30 and ND-8 run to t = 3 at steps 0.02, 0.01 and 0.005 in turn, and the largest step at which the energy of both moves by less than $`2 \times 10^{-4}`$ of E(0) is the step of every row; if none does, no row of part N runs" | each family of rows takes the largest of the three steps at which the energy of its own leg moved by less than $`2 \times 10^{-4}`$ of E(0) up to t = 3, and does not run if its leg passed at none. The rows at rest (NR-30, NR-30-B, NR-30-F, NR-30-L and NR-45) and the control CN2 take the leg NR-30: step 0.02; NR-30-D takes half of it. Each strength of the drive has a leg of its own: ND-8 has run and does not pass, so the row ND-8 does not run; ND-2 and ND-4 each run a leg to t = 3 at the three steps, in the box and at the spacing of the rows ND-2 and ND-4 (half-width 15, spacing 0.3). ND-4-B and ND-4-F take the step of ND-4, and ND-4-D half of it. ND-2 takes the smaller of its own step and that of ND-4 where ND-4 has one, so that the repeat at half the step still tests the step of ND-2 |
+
+As in P6, a leg is run on one grid and the other rows of its family take its step: the leg at rest tested radius 3 in the box of half-width 12 at spacing 0.3, and NR-45, NR-30-B, NR-30-F and NR-30-L take its step without a leg of their own, as the finer spacing and the larger boxes did in P6. NR-45 loses the test at its own radius and box that the leg of ND-8 gave under P6. Their guard is the condition of P7, a word only when the energy of the row stays within $`10^{-3}`$ of E(0).
+
+**What follows from it, stated before those legs and rows run.**
+
+| Case | What It Gives |
+| --- | --- |
+| CN2 is met | the rows at rest run at step 0.02, the row NR-30-D at 0.01; their words and the controls they need are those of P7 and P8, unchanged |
+| CN2 is not met in three tries | no row of part N runs (P11, unchanged) |
+| the leg of ND-4 passes at no step | ND-4 and its three repeats do not run. ND-2, if its own leg passes, runs and is printed without a word, since its word stands on the repeats of ND-4 (P8) |
+| the leg of ND-2 passes at no step | ND-2 does not run |
+| a driven row that runs | its word needs what P7, P8 and Amendment 2 ask, unchanged: its energy within $`10^{-3}`$ of E(0) over the whole row, a longer time than the leg; CN1 to CN4, and CN3b for SPLITS; for ND-4 its three repeats, for ND-2 the repeats of ND-4. CN5 asks that the change of the energy be at least 8 times smaller at half the step; between the two smaller steps the leg of ND-8 fell by 3.0, so a leg of ND-4 that passes does not secure a word |
+| no driven row gives a word | the question whether the line splits from OpenWave's start is not read in this go. The findings state the numbers above, those of the two new legs, and every driven row that ran, printed as found |
+
+**What was known when it was written (not blind).** The numbers of the table. The controls CN1, CN3, CN3b and CN4 had run and were met at their first try; CN2 had not run. Of the rows at rest nothing beyond the table: the record of the pilot holds the energies of its legs over time and no read of a line, and those series were not opened beyond the numbers above. Of ND-2 and ND-4 nothing: their starts carry one sixteenth and one quarter of the kinetic energy of ND-8's, and no leg of theirs had run. **The drafter's expectation, not scored:** the legs of ND-2 and ND-4 are not expected to pass, since the change of the driven leg fell more slowly than that of the leg at rest and stayed 47 times above the bar at the smallest step.
+
+**The script.** The script of part N held one step for every row and stopped all of them after the pilot. It is changed for the rule above and frozen again; the items that ran under its first identity (the four controls and the pilot) are kept and are named as such in the summary.
+
+**The budget.** The rows at rest and CN2 at step 0.02, and the two new legs at the three steps, are about $`2.4 \times 10^{10}`$ node-evaluations. If the legs of ND-2 and ND-4 pass, their rows add up to $`9.2 \times 10^{10}`$ at the smallest step. Both cases are inside the count of P9 for part N, which was made at the smallest step for every row.
+
+## TASK REVIEW (2026-12-26 UTC), parts T and N
+
+**Task Duration:** 11:44 (from the go to the review; one go with part Q of [M5.78](m5_78_task_details.md); the script of part N was frozen a second time after Amendment 3)
+**Usage Cap Triggered:** NO
+
+**Results.** Every item of both parts ended, no row was cut for the budget, and no code fault occurred. Five rows of part N did not run, by the rule of the pilot as amended (ND-4 with its three repeats, and ND-8). Every control that names an input, CT1 to CT6, CN1 to CN4 and CN3b, was met at its first try with that input returning the other answer; the comparisons of rows CN5 to CN7 were not met ([findings](m5_65_findings.md)).
+
+| Read | Status |
+| --- | --- |
+| Part T, with the quadratic term, on T40-12: UPRIGHT IS LOWEST | ✅ measured: the leaning start ended $`5.7 \times 10^{-12}`$, relative, from the upright end with a lean of $`2.4 \times 10^{-7}`$; all eleven ends with the quadratic term CONVERGED |
+| Part T, without it, on the upright start of Z40-12: LEAVES BY A BREAK OF THE GRID | ✅ measured: 60.36 and 48.02 percent under the plateau at spacings 0.3 and 0.25, with a break. In the words of P4, "a state the grid sets, and nothing is said by it about the continuum" |
+| The leaning starts of Z40-12: no word | ✅ by the rule: 81.91 to 83.20 percent under the plateau with a lean of 0.291 to 0.297, each with a break, where LEAVES BY LEANING asks for none |
+| The checks of the instrument: the logarithm on the ladder (0.9932 and 0.9971) and between boxes (0.9938 and 0.9787) | ✅ measured |
+| The prints of A1 and A3: $`w_{2V}`$ 3.317, 3.441 and 3.533 at δ = 0.4, 0.2 and 0.1 beside the author's 3.425, 3.431 and 3.438; b = 0.305521 and 0.305886; M²/b = 1688.1 and 1686.1 | ✅ measured, without a word and not compared, as A1 and A3 state |
+| Part N, the rows at rest: no word | ✅ by the rules of P7 and P8: the energy changed by 0.00343 on NR-30 and 0.00383 on NR-45 against a bound of $`10^{-3}`$. The reads print no line from t = 3.25 on in the five rows of radius 3 and from t = 5.5 on in the row of radius 4.5, at 1.08 and 1.22 of the radius |
+| Part N, the driven rows: no word | ✅ by the rules of Amendment 3 and P8: ND-4 and ND-8 did not run, their legs passing at no step; ND-2 ran and was printed as found, one line that was gone from t = 7.75 on, with sets of 8 to 12 plaquettes at five reads |
+
+![The energy per length against the iteration for the rows without the quadratic term, with the plateau of the upright rows](../plots/m5_65_t_descent.png)
+
+![The radius of the line against time for the rows at rest and for ND-2](../plots/m5_65_n_radius.png)
+
+**Issues / blockers.**
+
+| Issue | Family |
+| --- | --- |
+| The pilot of P6 tied the rows at rest to the strongest drive, and its legs ended at t = 3, before the line closed at t = 3.25. Amendment 3 untied the families after the pilot was seen; the energy of the rows at rest then left its bound at t of 7 to 11, at the step the leg had passed, and the rule gave no word | wrong diagnostic for the regime |
+| The other answer of CN3 was derived in the plan and was wrong (1, not 2) | unfalsifiable check (closed by Amendment 2 before any run of part N; its second occurrence, after the first part of M5.78) |
+| The box of P7 around two lines could not be drawn when the third line lay inside it, so one word could not have been given in the geometry of the author's own run | unfalsifiable check (closed by Amendment 2, with the control CN3b) |
+| The other lines of ND-2 are sets of 8 to 12 plaquettes with radii at or under one spacing; the limit of 8 plaquettes of P7 counts them as lines | artifact read as result (guarded: no word follows either way, and the findings print the count at other limits, marked as made after the run) |
+| On Z40-12 the leaning starts lay 21 to 22 percent under the plateau with a lean at iteration 100, before the first logged break at 200; the rule reads the cap, where each held a break | wrong diagnostic for the regime (printed in the findings, marked as made after the run, with no word) |
+| The core radius of K30-12 at spacing 0.3 passes RES by 2 percent and depends on how the gap is interpolated (0.2785 to 0.3093 over eight variants) | resolution mistaken for accuracy (guarded: the margin and the variants are printed beside RES) |
+| A tracked file of plan-time probes carried a field of machine timing | none: removed with this record |
+
+**Checks of the record.** Before anything ran, each script was read against the plan by an AI agent that had not written it; Amendments 2 and 3 were each read twice by agents asked to refute them, and the changed script of part N was read again. After the run, two AI agents recomputed parts T and N from the stored fields with code of their own and refuted no number and no word; a further agent read the findings as a record and found one sentence that would have misled on ND-2, corrected; a numbers check compared about 2,300 cells of the findings with the tracked summaries and found none that differs. What the recomputations could not check is listed on the [findings page](m5_65_findings.md#what-was-checked-and-by-whom).
+
+**Deviations from plan.** (1) Amendment 1, written after the author's answers and before any run. (2) Amendment 2, written after the code was read and before any control or run of part N. (3) Amendment 3, written after the pilot of part N with its numbers known: it is not blind, and every outcome of part N is stated as given under it. (4) The readings of B4 of Amendment 2. (5) Tables made after the run, each marked as such and carrying no word.
+
+**Action needed.** The results go to the author in one post. By the rule as it stands, what would give the rows at rest a word is the same rows at a time step of 0.01, at which the row at half the step kept its energy within $`1.1 \times 10^{-4}`$; that run was not made. The crossing, the last part of this task, has no plan.
+
+**Scope**: 24 relaxed states of a straight line on OpenWave's action in boxes of half-width 9 to 48, and seven evolutions of a closed line without a whole turn to t = 12 or 15; it licenses the two words of part T for the starts that were run and the printed numbers, and it licenses no weight per length without a box, no statement on the continuum without the quadratic term, no word of part N, no statement on the author's chain action, and no move of a cell of [`MODELS.md`](../../../../../MODELS.md).
+
+**Findings.** On OpenWave's action a straight half-turn line about the long axis was lowest upright with the quadratic gradient term, and without that term it left its plateau by a break of the grid, a state the grid sets. A closed line without a whole turn at rest was gone at 1.08 and 1.22 of its radius in every row, as a print without a word; the driven rows gave no word.
+
+**Research docs created / updated.** [`m5_65_findings.md`](m5_65_findings.md); [`m5_65_t_summary.json`](../data/m5_65_t_summary.json), [`m5_65_n_summary.json`](../data/m5_65_n_summary.json), [`m5_65_plan_probes.txt`](../data/m5_65_plan_probes.txt); the scripts [`m5_65_t_run.py`](../scripts/m5_65_t_run.py), [`m5_65_n_run.py`](../scripts/m5_65_n_run.py), [`m5_65_pool.py`](../scripts/m5_65_pool.py), [`m5_65_t_report.py`](../scripts/m5_65_t_report.py), [`m5_65_n_report.py`](../scripts/m5_65_n_report.py), [`m5_65_probe_rings_b.py`](../scripts/m5_65_probe_rings_b.py); the figures [`m5_65_t_descent.png`](../plots/m5_65_t_descent.png), [`m5_65_t_logarithm.png`](../plots/m5_65_t_logarithm.png), [`m5_65_t_fields_z.png`](../plots/m5_65_t_fields_z.png), [`m5_65_t_fields_quadratic.png`](../plots/m5_65_t_fields_quadratic.png), [`m5_65_n_radius.png`](../plots/m5_65_n_radius.png), [`m5_65_n_energy.png`](../plots/m5_65_n_energy.png), [`m5_65_n_terms.png`](../plots/m5_65_n_terms.png), [`m5_65_n_sections_nr30.png`](../plots/m5_65_n_sections_nr30.png), [`m5_65_n_sections_nd2.png`](../plots/m5_65_n_sections_nd2.png); the [roadmap](../m5_roadmap.md); the [registry of recipes](../m5_theory_canonical.md) § 6; the [thread record](m5_32_convo.md).
