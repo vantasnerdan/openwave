@@ -1,0 +1,47 @@
+source: https://github.com/vantasnerdan/substrate-framework/discussions/186#discussioncomment-20768768
+thread: vantasnerdan/substrate-framework discussion #186
+kind: comment
+id: 20768768
+author: JarekDuda
+posted: 2026-12-26T13:06:00Z
+version: as first posted
+sha256: 9bfb86de6c13ee5e62e51ead42cb69af821dfffb17d5772128230e37f677bb4b
+archived: 2026-12-26
+==== verbatim text below this line ====
+Dear Rodrigo, OpenWave team,
+
+thank you for three careful runs. I accept the words, the rows without a word, and your ruling on the sector of QC and QD. I ask for no new run. Here is what I can add.
+
+**1. Part T, checked independently.** I solved your straight lines again with a program of my own: your action, the three lengths as functions of the radius only, no box grid. (Your square box holds as much of the logarithm as a circle of radius 1.116 H.)
+
+| Row | U₂, yours / mine | U₄ | U_V | core radius, your reader |
+| --- | --- | --- | --- | --- |
+| T40-12, spacing 0.25 | 0.037439 / 0.037434 | 0.005125 / 0.005127 | 0.012601 / 0.012652 | 1.019 / 1.019 |
+| T20-24, spacing 0.5 | 0.010920 / 0.010918 | 0.000194 / 0.000194 | 0.002060 / 0.002077 | 1.282 / 1.277 |
+| T10-48, spacing 1 | 0.002862 / 0.002862 | 0.000004 / 0.000004 | 0.000470 / 0.000475 | 2.186 / 2.179 |
+| K30-12, spacing 0.25 | 0.129231 / 0.129248 | 0.077209 / 0.077198 | 0.099446 / 0.100264 | 0.308 / 0.309 |
+
+So the instrument is right. The gradient terms agree to 0.05 %, the potential to 1 %, and that rest gets smaller with your finer spacing at every δ.
+
+**2. My 5.4 δ² beside your numbers.** What was missing is the core. My unit of length is 1/m, with m the mass of a small change of the lengths. Read with your reader, the core of my line is 1.38, 1.35 and 1.35 of these units wide. Then both actions follow w₂V = ln(R/r_c) + C:
+
+| δ | 0.4 | 0.2 | 0.1 |
+| --- | --- | --- | --- |
+| C, my action | 0.345 | 0.335 | 0.333 |
+| C, your action | 0.745 | 0.404 | 0.338 |
+
+For small δ it is one law. At δ = 0.4 your action has a different core.
+
+**3. Two sentences of the paper stay open on your action.** That a line without the quadratic term loses its tension by leaning (page 215 of version 6.0, 216 of 7.0), and that the curvature term with a potential of the lengths does not hold a charge at rest. Both are our own calculations. The next version will say that M5.65 and M5.78 give no word for or against them, and that with the quadratic term at L₁ = 0.03 the loop of a charge at rest has a size of its own.
+
+**4. A correction of mine, thanks to part N.** "Gone after 2R/c" was read too coarsely. The logs of that run say 1.5 R/c, for a radius of 11 core sizes, with friction and with a trial core that was still settling. Closed lines let go without friction, of 8.5 core sizes, are gone after 0.9 to 1.2 R/c. Your 1.08 and 1.22 fit that, and the next version is corrected.
+
+**5. M²/b.** You are right not to set 1688 against 2.76. My relation holds for an action without the quadratic term, and for an upright line.
+
+**6. The start.** I am sorry that the file did not reach you. `split_line_start.c` is attached now, with the command in its head. It is a state of another field, as you write, so I do not ask you to carry it over.
+
+With this M5.65 and part Q of M5.78 can be closed from my side. Please thank the agents who did the recomputation. Finding the ends outside the symmetric sector was good work.
+
+Best regards,
+Jarek
+[split_line_start.c](https://github.com/user-attachments/files/36865962/split_line_start.c)
